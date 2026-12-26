@@ -1,0 +1,1271 @@
+{
+  "generatedAt": "2026-12-26T18:31:06.294785+00:00",
+  "datasetYear": 2026,
+  "totalIncidents": 126,
+  "knownTimeCount": 99,
+  "unknownTimeCount": 27,
+  "nightDawnCount": 73,
+  "nightDawnPct": 73.7,
+  "activeClusterCount": 9,
+  "highAlertDistrictCount": 10,
+  "timeDistribution": [
+    {
+      "key": "malam",
+      "label": "Malam (18.30–24.00)",
+      "count": 39,
+      "isPeak": true
+    },
+    {
+      "key": "dini_hari",
+      "label": "Dini Hari (00.00–05.00)",
+      "count": 34,
+      "isPeak": true
+    },
+    {
+      "key": "pagi_sore",
+      "label": "Pagi & Sore",
+      "count": 14,
+      "isPeak": false
+    },
+    {
+      "key": "siang",
+      "label": "Siang (11.00–15.00)",
+      "count": 12,
+      "isPeak": false
+    }
+  ],
+  "categoryDistribution": [
+    {
+      "label": "Begal & Curas",
+      "count": 30
+    },
+    {
+      "label": "Penganiayaan Berat / Sajam",
+      "count": 27
+    },
+    {
+      "label": "Curanmor",
+      "count": 21
+    },
+    {
+      "label": "Tawuran & Geng Motor",
+      "count": 15
+    },
+    {
+      "label": "Pencurian (Curat) & Lainnya",
+      "count": 10
+    },
+    {
+      "label": "Penjambretan (Jambret)",
+      "count": 10
+    },
+    {
+      "label": "Pembunuhan",
+      "count": 8
+    },
+    {
+      "label": "Narkoba & Obat Ilegal",
+      "count": 5
+    }
+  ],
+  "districts": [
+    {
+      "kecamatan": "Babakan Ciparay",
+      "totalInsiden": 9,
+      "skorKeparahan": 32,
+      "insidenMalamDiniHari": 5,
+      "indeksPrioritas": 39.5,
+      "tingkat": "tinggi",
+      "labelTingkat": "Waspada Tinggi",
+      "simbol": "▲",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.5794,
+        -6.9458
+      ],
+      "ringkasanWarga": "Tercatat 9 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan.",
+        "Simpan nomor Polisi 110 (bebas pulsa, 24 jam) untuk situasi darurat."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 10,
+          "tingkat": "Tinggi"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 5,
+          "tingkat": "Sedang"
+        },
+        "sore": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "malam": {
+          "skor": 8,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Coblong",
+      "totalInsiden": 10,
+      "skorKeparahan": 30,
+      "insidenMalamDiniHari": 6,
+      "indeksPrioritas": 39.0,
+      "tingkat": "tinggi",
+      "labelTingkat": "Waspada Tinggi",
+      "simbol": "▲",
+      "kategoriDominan": "Curanmor",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.6133,
+        -6.8856
+      ],
+      "ringkasanWarga": "Tercatat 10 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus curanmor.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Gunakan kunci ganda dan parkir kendaraan di area terang yang terpantau.",
+        "Simpan nomor Polisi 110 (bebas pulsa, 24 jam) untuk situasi darurat."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 10,
+          "tingkat": "Tinggi"
+        },
+        "pagi": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 9,
+          "tingkat": "Tinggi"
+        }
+      }
+    },
+    {
+      "kecamatan": "Cicendo",
+      "totalInsiden": 9,
+      "skorKeparahan": 32,
+      "insidenMalamDiniHari": 4,
+      "indeksPrioritas": 38.0,
+      "tingkat": "tinggi",
+      "labelTingkat": "Waspada Tinggi",
+      "simbol": "▲",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.5958,
+        -6.9042
+      ],
+      "ringkasanWarga": "Tercatat 9 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan.",
+        "Simpan nomor Polisi 110 (bebas pulsa, 24 jam) untuk situasi darurat."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 8,
+          "tingkat": "Sedang"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 11,
+          "tingkat": "Tinggi"
+        }
+      }
+    },
+    {
+      "kecamatan": "Astanaanyar",
+      "totalInsiden": 6,
+      "skorKeparahan": 23,
+      "insidenMalamDiniHari": 4,
+      "indeksPrioritas": 29.0,
+      "tingkat": "tinggi",
+      "labelTingkat": "Waspada Tinggi",
+      "simbol": "▲",
+      "kategoriDominan": "Curanmor",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.5992,
+        -6.9317
+      ],
+      "ringkasanWarga": "Tercatat 6 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus curanmor.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Gunakan kunci ganda dan parkir kendaraan di area terang yang terpantau.",
+        "Simpan nomor Polisi 110 (bebas pulsa, 24 jam) untuk situasi darurat."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 10,
+          "tingkat": "Tinggi"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Cibeunying Kaler",
+      "totalInsiden": 6,
+      "skorKeparahan": 23,
+      "insidenMalamDiniHari": 3,
+      "indeksPrioritas": 27.5,
+      "tingkat": "tinggi",
+      "labelTingkat": "Waspada Tinggi",
+      "simbol": "▲",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.6322,
+        -6.8953
+      ],
+      "ringkasanWarga": "Tercatat 6 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan.",
+        "Simpan nomor Polisi 110 (bebas pulsa, 24 jam) untuk situasi darurat."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 7,
+          "tingkat": "Sedang"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 8,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Rancasari",
+      "totalInsiden": 6,
+      "skorKeparahan": 19,
+      "insidenMalamDiniHari": 5,
+      "indeksPrioritas": 26.5,
+      "tingkat": "tinggi",
+      "labelTingkat": "Waspada Tinggi",
+      "simbol": "▲",
+      "kategoriDominan": "Penganiayaan Berat / Sajam",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.6711,
+        -6.9511
+      ],
+      "ringkasanWarga": "Tercatat 6 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus penganiayaan berat / sajam.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Segera putar balik atau menjauh bila melihat kerumunan mencurigakan di jalan.",
+        "Simpan nomor Polisi 110 (bebas pulsa, 24 jam) untuk situasi darurat."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 6,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 9,
+          "tingkat": "Tinggi"
+        }
+      }
+    },
+    {
+      "kecamatan": "Bojongloa Kidul",
+      "totalInsiden": 5,
+      "skorKeparahan": 18,
+      "insidenMalamDiniHari": 5,
+      "indeksPrioritas": 25.5,
+      "tingkat": "tinggi",
+      "labelTingkat": "Waspada Tinggi",
+      "simbol": "▲",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.5967,
+        -6.9497
+      ],
+      "ringkasanWarga": "Tercatat 5 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan.",
+        "Simpan nomor Polisi 110 (bebas pulsa, 24 jam) untuk situasi darurat."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 10,
+          "tingkat": "Tinggi"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 8,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Gedebage",
+      "totalInsiden": 5,
+      "skorKeparahan": 21,
+      "insidenMalamDiniHari": 2,
+      "indeksPrioritas": 24.0,
+      "tingkat": "tinggi",
+      "labelTingkat": "Waspada Tinggi",
+      "simbol": "▲",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.6917,
+        -6.9583
+      ],
+      "ringkasanWarga": "Tercatat 5 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan.",
+        "Simpan nomor Polisi 110 (bebas pulsa, 24 jam) untuk situasi darurat."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 5,
+          "tingkat": "Sedang"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "malam": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Regol",
+      "totalInsiden": 6,
+      "skorKeparahan": 18,
+      "insidenMalamDiniHari": 3,
+      "indeksPrioritas": 22.5,
+      "tingkat": "tinggi",
+      "labelTingkat": "Waspada Tinggi",
+      "simbol": "▲",
+      "kategoriDominan": "Curanmor",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.6083,
+        -6.9417
+      ],
+      "ringkasanWarga": "Tercatat 6 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus curanmor.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Gunakan kunci ganda dan parkir kendaraan di area terang yang terpantau.",
+        "Simpan nomor Polisi 110 (bebas pulsa, 24 jam) untuk situasi darurat."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 3,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 3,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "malam": {
+          "skor": 6,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Panyileukan",
+      "totalInsiden": 5,
+      "skorKeparahan": 18,
+      "insidenMalamDiniHari": 3,
+      "indeksPrioritas": 22.5,
+      "tingkat": "tinggi",
+      "labelTingkat": "Waspada Tinggi",
+      "simbol": "▲",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.7089,
+        -6.9339
+      ],
+      "ringkasanWarga": "Tercatat 5 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan.",
+        "Simpan nomor Polisi 110 (bebas pulsa, 24 jam) untuk situasi darurat."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 5,
+          "tingkat": "Sedang"
+        },
+        "malam": {
+          "skor": 6,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Sumur Bandung",
+      "totalInsiden": 5,
+      "skorKeparahan": 15,
+      "insidenMalamDiniHari": 4,
+      "indeksPrioritas": 21.0,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Tawuran & Geng Motor",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.6111,
+        -6.9167
+      ],
+      "ringkasanWarga": "Tercatat 5 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus tawuran & geng motor.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Segera putar balik atau menjauh bila melihat kerumunan mencurigakan di jalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 8,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 2,
+          "tingkat": "Rendah"
+        }
+      }
+    },
+    {
+      "kecamatan": "Bojongloa Kaler",
+      "totalInsiden": 5,
+      "skorKeparahan": 18,
+      "insidenMalamDiniHari": 1,
+      "indeksPrioritas": 19.5,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Penganiayaan Berat / Sajam",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.5878,
+        -6.9333
+      ],
+      "ringkasanWarga": "Tercatat 5 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus penganiayaan berat / sajam.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Segera putar balik atau menjauh bila melihat kerumunan mencurigakan di jalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "siang": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        }
+      }
+    },
+    {
+      "kecamatan": "Bandung Wetan",
+      "totalInsiden": 5,
+      "skorKeparahan": 16,
+      "insidenMalamDiniHari": 2,
+      "indeksPrioritas": 19.0,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Penganiayaan Berat / Sajam",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.6186,
+        -6.9044
+      ],
+      "ringkasanWarga": "Tercatat 5 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus penganiayaan berat / sajam.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Segera putar balik atau menjauh bila melihat kerumunan mencurigakan di jalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 2,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 3,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Buahbatu",
+      "totalInsiden": 5,
+      "skorKeparahan": 16,
+      "insidenMalamDiniHari": 1,
+      "indeksPrioritas": 17.5,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Siang (11:00 - 15:00)",
+      "jamRawanSingkat": "Siang (11.00–15.00)",
+      "centroid": [
+        107.6533,
+        -6.9567
+      ],
+      "ringkasanWarga": "Tercatat 5 kejadian sepanjang tahun 2026. Paling sering terjadi saat Siang (11.00–15.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Tetap perhatikan kondisi sekitar dan pilih koridor jalan utama yang ramai.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "siang": {
+          "skor": 10,
+          "tingkat": "Tinggi"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 2,
+          "tingkat": "Rendah"
+        }
+      }
+    },
+    {
+      "kecamatan": "Ujungberung",
+      "totalInsiden": 4,
+      "skorKeparahan": 13,
+      "insidenMalamDiniHari": 3,
+      "indeksPrioritas": 17.5,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Curanmor",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.7028,
+        -6.9083
+      ],
+      "ringkasanWarga": "Tercatat 4 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus curanmor.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Gunakan kunci ganda dan parkir kendaraan di area terang yang terpantau."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 5,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 5,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Antapani",
+      "totalInsiden": 4,
+      "skorKeparahan": 13,
+      "insidenMalamDiniHari": 2,
+      "indeksPrioritas": 16.0,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.6628,
+        -6.9178
+      ],
+      "ringkasanWarga": "Tercatat 4 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Lengkong",
+      "totalInsiden": 4,
+      "skorKeparahan": 12,
+      "insidenMalamDiniHari": 2,
+      "indeksPrioritas": 15.0,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.6178,
+        -6.9347
+      ],
+      "ringkasanWarga": "Tercatat 4 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 6,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 2,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        }
+      }
+    },
+    {
+      "kecamatan": "Sukajadi",
+      "totalInsiden": 3,
+      "skorKeparahan": 12,
+      "insidenMalamDiniHari": 2,
+      "indeksPrioritas": 15.0,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.5933,
+        -6.8889
+      ],
+      "ringkasanWarga": "Tercatat 3 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 8,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Bandung Kulon",
+      "totalInsiden": 3,
+      "skorKeparahan": 10,
+      "insidenMalamDiniHari": 3,
+      "indeksPrioritas": 14.5,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Tawuran & Geng Motor",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.5653,
+        -6.9261
+      ],
+      "ringkasanWarga": "Tercatat 3 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus tawuran & geng motor.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Segera putar balik atau menjauh bila melihat kerumunan mencurigakan di jalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 10,
+          "tingkat": "Tinggi"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        }
+      }
+    },
+    {
+      "kecamatan": "Arcamanik",
+      "totalInsiden": 3,
+      "skorKeparahan": 11,
+      "insidenMalamDiniHari": 2,
+      "indeksPrioritas": 14.0,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.6833,
+        -6.9231
+      ],
+      "ringkasanWarga": "Tercatat 3 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 8,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Cinambo",
+      "totalInsiden": 3,
+      "skorKeparahan": 10,
+      "insidenMalamDiniHari": 2,
+      "indeksPrioritas": 13.0,
+      "tingkat": "sedang",
+      "labelTingkat": "Hati-Hati",
+      "simbol": "●",
+      "kategoriDominan": "Curanmor",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.6978,
+        -6.9367
+      ],
+      "ringkasanWarga": "Tercatat 3 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus curanmor.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Gunakan kunci ganda dan parkir kendaraan di area terang yang terpantau."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "pagi": {
+          "skor": 3,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 3,
+          "tingkat": "Rendah"
+        }
+      }
+    },
+    {
+      "kecamatan": "Cibiru",
+      "totalInsiden": 3,
+      "skorKeparahan": 10,
+      "insidenMalamDiniHari": 1,
+      "indeksPrioritas": 11.5,
+      "tingkat": "rendah",
+      "labelTingkat": "Pantau Normal",
+      "simbol": "■",
+      "kategoriDominan": "Curanmor",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.7228,
+        -6.9239
+      ],
+      "ringkasanWarga": "Tercatat 3 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus curanmor.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Gunakan kunci ganda dan parkir kendaraan di area terang yang terpantau."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 3,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        },
+        "malam": {
+          "skor": 3,
+          "tingkat": "Rendah"
+        }
+      }
+    },
+    {
+      "kecamatan": "Andir",
+      "totalInsiden": 4,
+      "skorKeparahan": 8,
+      "insidenMalamDiniHari": 2,
+      "indeksPrioritas": 11.0,
+      "tingkat": "rendah",
+      "labelTingkat": "Pantau Normal",
+      "simbol": "■",
+      "kategoriDominan": "Narkoba & Obat Ilegal",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.5794,
+        -6.9147
+      ],
+      "ringkasanWarga": "Tercatat 4 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus narkoba & obat ilegal.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Waspadai lingkungan sekitar dan beri tahu keluarga saat bepergian."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Kiaracondong",
+      "totalInsiden": 3,
+      "skorKeparahan": 8,
+      "insidenMalamDiniHari": 2,
+      "indeksPrioritas": 11.0,
+      "tingkat": "rendah",
+      "labelTingkat": "Pantau Normal",
+      "simbol": "■",
+      "kategoriDominan": "Curanmor",
+      "shiftKritis": "Dini Hari (00:00 - 05:00)",
+      "jamRawanSingkat": "Dini Hari (00.00–05.00)",
+      "centroid": [
+        107.6483,
+        -6.9297
+      ],
+      "ringkasanWarga": "Tercatat 3 kejadian sepanjang tahun 2026. Paling sering terjadi saat Dini Hari (00.00–05.00), dominan kasus curanmor.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Gunakan kunci ganda dan parkir kendaraan di area terang yang terpantau."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 3,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 3,
+          "tingkat": "Rendah"
+        }
+      }
+    },
+    {
+      "kecamatan": "Batununggal",
+      "totalInsiden": 2,
+      "skorKeparahan": 7,
+      "insidenMalamDiniHari": 1,
+      "indeksPrioritas": 8.5,
+      "tingkat": "rendah",
+      "labelTingkat": "Pantau Normal",
+      "simbol": "■",
+      "kategoriDominan": "Begal & Curas",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.6386,
+        -6.9325
+      ],
+      "ringkasanWarga": "Tercatat 2 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus begal & curas.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 3,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Bandung Kidul",
+      "totalInsiden": 1,
+      "skorKeparahan": 5,
+      "insidenMalamDiniHari": 1,
+      "indeksPrioritas": 6.5,
+      "tingkat": "rendah",
+      "labelTingkat": "Pantau Normal",
+      "simbol": "■",
+      "kategoriDominan": "Pembunuhan",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.6306,
+        -6.9569
+      ],
+      "ringkasanWarga": "Tercatat 1 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus pembunuhan.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Waspadai lingkungan sekitar dan beri tahu keluarga saat bepergian."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 5,
+          "tingkat": "Sedang"
+        }
+      }
+    },
+    {
+      "kecamatan": "Cibeunying Kidul",
+      "totalInsiden": 1,
+      "skorKeparahan": 4,
+      "insidenMalamDiniHari": 1,
+      "indeksPrioritas": 5.5,
+      "tingkat": "rendah",
+      "labelTingkat": "Pantau Normal",
+      "simbol": "■",
+      "kategoriDominan": "Penganiayaan Berat / Sajam",
+      "shiftKritis": "Malam (18:30 - 24:00)",
+      "jamRawanSingkat": "Malam (18.30–24.00)",
+      "centroid": [
+        107.6436,
+        -6.9036
+      ],
+      "ringkasanWarga": "Tercatat 1 kejadian sepanjang tahun 2026. Paling sering terjadi saat Malam (18.30–24.00), dominan kasus penganiayaan berat / sajam.",
+      "saranWarga": [
+        "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+        "Segera putar balik atau menjauh bila melihat kerumunan mencurigakan di jalan."
+      ],
+      "jadwalWaktu": {
+        "diniHari": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "pagi": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "siang": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "sore": {
+          "skor": 0,
+          "tingkat": "Rendah"
+        },
+        "malam": {
+          "skor": 4,
+          "tingkat": "Sedang"
+        }
+      }
+    }
+  ]
+}

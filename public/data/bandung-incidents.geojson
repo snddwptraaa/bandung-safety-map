@@ -1,0 +1,3407 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.7046,
+          -6.9088
+        ]
+      },
+      "properties": {
+        "eventId": "E01",
+        "judul": "Akhir Bahagia Pedagang Sayur Ujungberung Usai Motornya Digondol Maling",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Ujungberung",
+        "detailTkp": "Kec. Ujungberung",
+        "jamKejadian": "20:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Jumat, 24 Jul 2026 20:30 WIB",
+        "sumber": "Master Portal",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8588649/akhir-bahagia-pedagang-sayur-ujungberung-usai-motornya-digondol-maling",
+        "clusterId": 0,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.72319,
+          -6.92297
+        ]
+      },
+      "properties": {
+        "eventId": "E02",
+        "judul": "Maling Motor di Cibiru Ajak Mantan Istri, Berakhir Babak Belur",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Cibiru",
+        "detailTkp": "Kec. Cibiru",
+        "jamKejadian": "08:36",
+        "faseWaktu": "Pagi (05:00 - 11:00)",
+        "faseSingkat": "Pagi (05.00–11.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "Minggu, 21 Jun 2026 08:36 WIB",
+        "sumber": "Master Portal",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8540550/maling-motor-di-cibiru-ajak-mantan-istri-berakhir-babak-belur",
+        "clusterId": 1,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.68476,
+          -6.92487
+        ]
+      },
+      "properties": {
+        "eventId": "E04",
+        "judul": "Heboh Maling Motor Tertangkap Basah di Arcamanik Bandung - detikcom",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Arcamanik",
+        "detailTkp": "Kec. Arcamanik",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "Thu, 07 May 2026 07:00:00 GMT",
+        "sumber": "Master Portal",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8478077/heboh-maling-motor-tertangkap-basah-di-arcamanik-bandung",
+        "clusterId": 0,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61203,
+          -6.88687
+        ]
+      },
+      "properties": {
+        "eventId": "E08",
+        "judul": "Serangan Massa Aksi Lukai 16 Polisi di Dago Bandung",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Coblong",
+        "detailTkp": "Dago",
+        "jamKejadian": "09:00",
+        "faseWaktu": "Pagi (05:00 - 11:00)",
+        "faseSingkat": "Pagi (05.00–11.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "Kamis, 22 Okt 2026 09:00 WIB",
+        "sumber": "Master Portal",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8717483/serangan-massa-aksi-lukai-16-polisi-di-dago-bandung",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6323,
+          -6.89608
+        ]
+      },
+      "properties": {
+        "eventId": "E09",
+        "judul": "Aksi Curanmor di Bandung, Pelaku Kabur Usai Todongkan Senpi",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Cibeunying Kaler",
+        "detailTkp": "Kec. Cibeunying Kaler",
+        "jamKejadian": "11:37",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "Kamis, 08 Okt 2026 11:37 WIB",
+        "sumber": "Master Portal",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8697653/aksi-curanmor-di-bandung-pelaku-kabur-usai-todongkan-senpi",
+        "clusterId": 3,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.691536,
+          -6.927698
+        ]
+      },
+      "properties": {
+        "eventId": "E10",
+        "judul": "Pria di Cinambo Bandung Tewas Dibacok di Kontrakan, Motor Raib - ANTARA News Jawa Barat",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Cinambo",
+        "detailTkp": "Jalan Sandang, Kecamatan Cinambo",
+        "jamKejadian": "00:30",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Fri, 17 Apr 2026 07:00:00 GMT",
+        "sumber": "Master Portal",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNDdhVTVUYVhXUVRpM3RHYWppc0JhaG1rNGtfNW8yUklkTXZ0YS1XbWotR3ROXzBNVC1JZ1BQRnlVdjdtelNxMEE1d3JSS1FZMWdyUWZBbWxTeEFfWkthZW5pVnc3RnV0UUEycjMtWGFJOGFrZGdUN1o0c2FiUkg2cU52bkpSd2Yta25lX25FSEFLOUZqQXVvTWszZzBiQ3p2dGM4YUZYc9IBrAFBVV95cUxPLW0wTEpBbjFES3FRUXNjQXBsVldWSUlwWXJGb0MtbElxLU1XNUJ1ZFNlSk9qaXhCcXNGZmxsckVlZ0E5XzlvX1E0UmJxUm9fUFFsVGNmS2ZEaFhxS2JZSUpJNk1odXBJYXRteDlrbzBvQUc5dmdsOElrbFFqUEVQZHhrcmVQb1MwWGVBMzRGNEJ5TmVCSzVCSTlhdHVnSjBORmdSdURiRThSc2g5?oc=5",
+        "clusterId": 0,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59586,
+          -6.9054
+        ]
+      },
+      "properties": {
+        "eventId": "E14",
+        "judul": "Sasar Korban Lengah di Lengkong dan Cicendo, Pelaku Jambret di Kota Bandung Dibekuk Polisi - harapanrakyat.com",
+        "kategori": "Penjambretan (Jambret)",
+        "bobot": 2,
+        "kecamatan": "Cicendo",
+        "detailTkp": "Kec. Cicendo",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "Mon, 10 Aug 2026 07:00:00 GMT",
+        "sumber": "Master Portal",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX29hMUNqX08xQkJURkxOdFlHVjZxdWhyVTAwVlpMR1pOelA0OW1BaUotaEF2c1l6SldIUlpwd0d0andtZnZzbHlYVklONXdRTzhuTHlfT3ZzYTUyRTdfUDZ4M1hfTV9kRTFzblZQekpmcXVfM2VLRGZXQ3JQWmh2d0JDRWZ1Qk90Sk5aQmtQVDNsT2R2OGQ2Y05tZlFtNVdob0dJcEhZZ0RuWjdtNjVuWEE4Y0tycmpQVVpTa29OM0dqdG52SDRr?oc=5",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.624776,
+          -6.933838
+        ]
+      },
+      "properties": {
+        "eventId": "E19",
+        "judul": "Asyik Jalan Pakai Google Maps, Wisatawan Asal Kaltim Dijambret di Jalan Lengkong Besar Bandung - Tribunjabar.id",
+        "kategori": "Penjambretan (Jambret)",
+        "bobot": 2,
+        "kecamatan": "Lengkong",
+        "detailTkp": "Jl. Lengkong Besar",
+        "jamKejadian": "05:25",
+        "faseWaktu": "Pagi (05:00 - 11:00)",
+        "faseSingkat": "Pagi (05.00–11.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "Thu, 30 Jul 2026 07:00:00 GMT",
+        "sumber": "Master Portal",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSnZWdG16VGVmRWxuMEUxZzlVc1Uxd3lwNzF2Mng0UnRITS1RMUU4b0plX01FWWFRRFQyWk9oRmg2ckpOOEYxY0NycDNNd1FGN3NMNlFWUUg0MUp0YkpENk9NRE1SSEN5ekEzV2dLNzlkUm10VmdJZHpqVk1sSUlXSUo1TUJuaXZoUkI5cVRQZ01DdUJ4RThpZlQ0YTRqX1hPZ0F4WEE3c3lFVlVCWFdCQXRMRmx3bjNZeGozNk5pNjdNSVluaGRxZjhBbjUxU3lVb1RKaFhzdHpzc2VF?oc=5",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61306,
+          -6.88486
+        ]
+      },
+      "properties": {
+        "eventId": "E20",
+        "judul": "Dosen UPI Jadi Korban Jambret di Coblong, HP, KTP, dan iPad Berisi Materi Kuliah Raib - PRFM News - Radio PRFM",
+        "kategori": "Penjambretan (Jambret)",
+        "bobot": 2,
+        "kecamatan": "Coblong",
+        "detailTkp": "Kec. Coblong",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "Thu, 09 Jul 2026 07:00:00 GMT",
+        "sumber": "Master Portal",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSXpBXzRBWEpjdmJzb3NHWjZLRzB1bElUZm03VlBZSVFJakc2T2U0TzBQc1dfdDlrcENVVXpIcGZpSUY2dHJWaElQWTlFSFVfUnN6SUx0N19KSnN2cFZMRDJRWmp5Wk9BbWlIMDBOUlpvbENicHJ0SWNXTW9IcjZ6VnNGUDQ2dGxWMmhRUzJHMWpTdnpYd3Y2MjZqcEdCaEJqMDhkUjk3TWpxNkk4T2NJZUxuMFQtZ3VsTFlIUHA3dm5nbnRCalN4VlFTcTZVbzdXaDQyMnFQT1N6VVFRbFZMZFJkbHEzZnpKT3fSAeMBQVVfeXFMTXRTTzRRanFmellnaTFsaGd3aHRoNHliZGttUE5GSEdFVklRT2ZzYVJNcUxtT2NybDZVcjNaZDNwT0c5cGUwTFRYdWtSQ3N2YWVjTFFxamlTN1FBQVhXRWxEN2xLbExNRjJ2SG5FUHEwWk9NU0JjNl9NRlBTX2lHRTYtZ1lHQUZqTXNrWS1uanBWX3E0ZnZzNFZzU2xnTEltdC1CeVJjZXFyYWVYdzYwcVVCeGc0LWVWMFh3Sjl1S0dENmdKX1pJV2xLSHBYemI1UUFIUmdJUjg2VVhoYUxuaHRJV2M?oc=5",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.63297,
+          -6.95426
+        ]
+      },
+      "properties": {
+        "eventId": "E27",
+        "judul": "Kesaksian Warga Soal Pembunuhan Perempuan oleh Mantan Ipar di Sekelimus Bandung",
+        "kategori": "Pembunuhan",
+        "bobot": 5,
+        "kecamatan": "Bandung Kidul",
+        "detailTkp": "Jalan Sekelimus Tengah",
+        "jamKejadian": "20:00",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "11 Mei 2026, Sekitar pukul 20.00 WIB (Bulan: Mei)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2405377/k",
+        "clusterId": -1,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.58193,
+          -6.94521
+        ]
+      },
+      "properties": {
+        "eventId": "E28",
+        "judul": "Pelaku Pemerkosaan dan Curas di Babakan Ciparay Bandung ternyata Residivis",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Babakan Ciparay",
+        "detailTkp": "Kawasan Babakan Ciparay",
+        "jamKejadian": "01:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "02 Jun 2026, sekitar pukul 01.00 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2463615/p",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.615406,
+          -6.884785
+        ]
+      },
+      "properties": {
+        "eventId": "E29",
+        "judul": "Polisi Amankan Pelaku Pemalakan Plat B saat Euforia Persib Juara di Bandung",
+        "kategori": "Pencurian (Curat) & Lainnya",
+        "bobot": 2,
+        "kecamatan": "Coblong",
+        "detailTkp": "Jalan Ir. H. Juanda (Dago), kawasan Coblong (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "31 Mei 2026 (Bulan: Mei)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2457514/p",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61225,
+          -6.88833
+        ]
+      },
+      "properties": {
+        "eventId": "E30",
+        "judul": "Dua Pelaku Curanmor di Sadangserang Bandung Berhasil Diamankan Warga",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Coblong",
+        "detailTkp": "Jalan Japati",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "15 Okt 2026 (Bulan: Oktober)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2815228/d",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59244,
+          -6.88693
+        ]
+      },
+      "properties": {
+        "eventId": "E32",
+        "judul": "Perempuan di Bandung Ditusuk Mantan Pacar, Luka di Perut dan Leher",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Sukajadi",
+        "detailTkp": "Kawasan Sukajadi",
+        "jamKejadian": "22:14",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "26 Okt 2026, sekitar pukul 22.14 WIB (Bulan: Oktober)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2842337/p",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.65356,
+          -6.95801
+        ]
+      },
+      "properties": {
+        "eventId": "E33",
+        "judul": "Polisi Amankan Pria yang Rampas Ponsel Pengendara Motor di Soetta Bandung",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Buahbatu",
+        "detailTkp": "Kawasan Buahbatu",
+        "jamKejadian": "12:20",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "31 Mei 2026, sekitar pukul 12.20 WIB (Bulan: Mei)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2457543/p",
+        "clusterId": 5,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.70461,
+          -6.91045
+        ]
+      },
+      "properties": {
+        "eventId": "E34",
+        "judul": "Terekam CCTV! Aksi Curanmor Gasak Dua Motor Warga di Ujungberung",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Ujungberung",
+        "detailTkp": "Kawasan Ujungberung",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "04 Sep 2026 (Bulan: September)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2706575/t",
+        "clusterId": 0,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59072,
+          -6.93585
+        ]
+      },
+      "properties": {
+        "eventId": "E35",
+        "judul": "Begal Beraksi Pagi Hari di Bandung, Rampas HP Korban yang Sedang Berolahraga",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Bojongloa Kaler",
+        "detailTkp": "Jalan Babakan Ciparay",
+        "jamKejadian": "07:30",
+        "faseWaktu": "Pagi (05:00 - 11:00)",
+        "faseSingkat": "Pagi (05.00–11.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "17 Jul 2026, sekitar pukul 07.30 WIB (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2576040/b",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59149,
+          -6.88727
+        ]
+      },
+      "properties": {
+        "eventId": "E36",
+        "judul": "Unggahan Dugaan Korban Begal di Kawasan Maranatha Bandung Tuai Sorotan Warganet",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Sukajadi",
+        "detailTkp": "Kawasan Sukajadi",
+        "jamKejadian": "14:00",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "18 Jul 2026, sekitar pukul 14.00 WIB (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2578861/u",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.65019,
+          -6.93267
+        ]
+      },
+      "properties": {
+        "eventId": "E37",
+        "judul": "Warga Kircon, Tangkap Pria Diduga Curanmor",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Kiaracondong",
+        "detailTkp": "Jalan Babakan Sari",
+        "jamKejadian": "21:00",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "21 Jul 2026, sekitar pukul 21.00 WIB (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2584858/w",
+        "clusterId": 4,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.68467,
+          -6.92186
+        ]
+      },
+      "properties": {
+        "eventId": "E38",
+        "judul": "Keributan Bersenjata Tajam di Arcamanik Bandung, Polisi Turun Tangan Selidiki",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Arcamanik",
+        "detailTkp": "Jalan Pesantren",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "14 Okt 2026 (Bulan: Oktober)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/hukum/2811661/keributan-bersenjata-tajam-di-arcamanik-bandung-polisi-turun-tangan-selidiki",
+        "clusterId": 0,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.62964,
+          -6.89367
+        ]
+      },
+      "properties": {
+        "eventId": "E39",
+        "judul": "Dugaan Begal di Cigadung Viral, Polisi Lakukan Penyelidikan",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Cibeunying Kaler",
+        "detailTkp": "Kawasan Cibeunying Kaler",
+        "jamKejadian": "-",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "06 Jul 2026 (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2549152/d",
+        "clusterId": 3,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6688,
+          -6.95195
+        ]
+      },
+      "properties": {
+        "eventId": "E40",
+        "judul": "Kronologis Pembacokan Remaja di Depo Air Minum Riung Bandung, 5 Pelaku dan Korban Tak Saling Kenal",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Rancasari",
+        "detailTkp": "Kawasan Rancasari",
+        "jamKejadian": "19:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Selasa, 27 Oktober 2026, pukul 19.30 WIB (Bulan: Maret)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-136363025/kronologis-pembacokan-remaja-di-depo-air-minum-riung-bandung-5-pelaku-dan-korban-tak-saling-kenal",
+        "clusterId": 6,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.65404,
+          -6.95452
+        ]
+      },
+      "properties": {
+        "eventId": "E41",
+        "judul": "Nekat Jambret Ponsel Anak di Cijaura, Pria Diamankan Polisi setelah Diamuk Warga",
+        "kategori": "Penjambretan (Jambret)",
+        "bobot": 2,
+        "kecamatan": "Buahbatu",
+        "detailTkp": "Kawasan Buahbatu",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "17 Okt 2026 (Bulan: Oktober)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2819834/nekat-jambret-ponsel-anak-di-cijaura-pria-diamankan-polisi-setelah-diamuk-warga",
+        "clusterId": 5,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.601609,
+          -6.933676
+        ]
+      },
+      "properties": {
+        "eventId": "E42",
+        "judul": "Dorong Motor Curian Tengah Malam di Pasirkoja Bandung, Pria ini Dicokok Polisi",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Astanaanyar",
+        "detailTkp": "Jalan Terusan Pasirkoja",
+        "jamKejadian": "00:40",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "25 Sep 2026 (Bulan: September)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2759618/d",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59815,
+          -6.93283
+        ]
+      },
+      "properties": {
+        "eventId": "E43",
+        "judul": "Cerita Kurir yang Dibegal saat Berteduh di Astanaanyar, Pelaku Todong Pisau",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Astanaanyar",
+        "detailTkp": "Jalan Maksudi",
+        "jamKejadian": "13:30",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "04 Mei 2026 (Bulan: Mei)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2386965/cerita-kurir-yang-dibegal-saat-berteduh-di-astanaanyar-pelaku-todong-pisau",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61413,
+          -6.88422
+        ]
+      },
+      "properties": {
+        "eventId": "E44",
+        "judul": "Diduga Curi Ponsel Pengunjung, Security di Kafe di Bandung Ditangkap Polisi",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Coblong",
+        "detailTkp": "Jalan Sumurbandung",
+        "jamKejadian": "01:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "09 Jun 2026, sekitar pukul 01.00 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2479439/d",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57923,
+          -6.94348
+        ]
+      },
+      "properties": {
+        "eventId": "E45",
+        "judul": "Tamu Nekat Curi Tiga TV Milik Hotel di Pasirkoja Bandung",
+        "kategori": "Pencurian (Curat) & Lainnya",
+        "bobot": 2,
+        "kecamatan": "Babakan Ciparay",
+        "detailTkp": "Kawasan Babakan Ciparay",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "Senin 17 Agustus 2026 (Bulan: Agustus)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2664092/t",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.624727,
+          -6.933619
+        ]
+      },
+      "properties": {
+        "eventId": "E46",
+        "judul": "Dua Begal Bersenjata Tajam di Cikawao Bandung Berhasil Diringkus Polisi",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Lengkong",
+        "detailTkp": "Jalan Cikawao",
+        "jamKejadian": "02:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "18 Jun 2026, sekitar pukul 02.00 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2501723/d",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61147,
+          -6.91514
+        ]
+      },
+      "properties": {
+        "eventId": "E47",
+        "judul": "Kasus Pembacokan di Jalan Natuna Kota Bandung, Kakak Korban Beberkan Kronologi",
+        "kategori": "Penjambretan (Jambret)",
+        "bobot": 2,
+        "kecamatan": "Sumur Bandung",
+        "detailTkp": "Jalan Natuna",
+        "jamKejadian": "-",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Selasa, 27 Oktober 2026 (Bulan: Januari)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-136111168/kasus-pembacokan-di-jalan-natuna-kota-bandung-kakak-korban-beberkan-kronologi",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.58776,
+          -6.93167
+        ]
+      },
+      "properties": {
+        "eventId": "E48",
+        "judul": "Polisi: Pabrik Tramadol di Kopo Bandung Raup Potensi Omzet Kotor Rp8 Miliar per Hari",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Bojongloa Kaler",
+        "detailTkp": "Kawasan Bojongloa Kaler",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "27 Okt 2026 (Bulan: Oktober)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2847093/polisi-pabrik-tramadol-di-kopo-bandung-raup-potensi-omzet-kotor-rp8-miliar-per-hari",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61817,
+          -6.90426
+        ]
+      },
+      "properties": {
+        "eventId": "E49",
+        "judul": "Polisi Selidiki Keributan Berujung Pembacokan di Taman Maluku Bandung",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Bandung Wetan",
+        "detailTkp": "Kawasan Bandung Wetan",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "08 Jul 2026 (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2553020/p",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.612612,
+          -6.940135
+        ]
+      },
+      "properties": {
+        "eventId": "E50",
+        "judul": "Nekat Curi Kotak Amal Masjid Raya Bandung, Seorang Pria Diamankan Polisi",
+        "kategori": "Pencurian (Curat) & Lainnya",
+        "bobot": 2,
+        "kecamatan": "Regol",
+        "detailTkp": "Kawasan Regol",
+        "jamKejadian": "21:00",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Rabu 26 Agustus 2026, sekitar pukul 21.00 WIB (Bulan: Agustus)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2683905/n",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.60912,
+          -6.94451
+        ]
+      },
+      "properties": {
+        "eventId": "E51",
+        "judul": "Curas Bermodus Pura-Pura Jadi DC di BKR Bandung, Polisi Amankan Tiga Tersangka",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Regol",
+        "detailTkp": "Kawasan Regol",
+        "jamKejadian": "17:30",
+        "faseWaktu": "Sore (15:00 - 18:30)",
+        "faseSingkat": "Sore (15.00–18.30)",
+        "timeGroup": "sore",
+        "waktuBerita": "15 Jul 2026 (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2570066/c",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.691694,
+          -6.927411
+        ]
+      },
+      "properties": {
+        "eventId": "E52",
+        "judul": "Polisi dan Maling Motor Baku Tembak di Bandung Pagi Tadi",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Cinambo",
+        "detailTkp": "Kawasan Cinambo",
+        "jamKejadian": "05:15",
+        "faseWaktu": "Pagi (05:00 - 11:00)",
+        "faseSingkat": "Pagi (05.00–11.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "Selasa, 27 Oktober 2026, pukul 05.15 WIB (Bulan: Februari)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-137757658/polisi-dan-maling-motor-baku-tembak-di-bandung-pagi-tadi",
+        "clusterId": 0,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5779,
+          -6.94335
+        ]
+      },
+      "properties": {
+        "eventId": "E53",
+        "judul": "Polisi Selidiki Jasad Perempuan Dalam Kardus di Bandung, Diduga Korban Pembunuhan",
+        "kategori": "Pembunuhan",
+        "bobot": 5,
+        "kecamatan": "Babakan Ciparay",
+        "detailTkp": "Jalan Terusan Suryani",
+        "jamKejadian": "11:00",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "01 Sep 2026, sekitar pukul 11.00 WIB (Bulan: September)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2699374/p",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.69323,
+          -6.95884
+        ]
+      },
+      "properties": {
+        "eventId": "E54",
+        "judul": "Polisi Kejar Pelaku Penusukan Pengemudi Ojol oleh OTK di Gedebage",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Gedebage",
+        "detailTkp": "Jalan Gedebage Selatan",
+        "jamKejadian": "02:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "22 Jun 2026, sekitar pukul 02.00 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2510313/p",
+        "clusterId": 7,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.68916,
+          -6.95993
+        ]
+      },
+      "properties": {
+        "eventId": "E55",
+        "judul": "Pria Ini Curhat di Medsos, Ayahnya Nyaris jadi Korban Penusukan di Pasar Gedebage Bandung",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Gedebage",
+        "detailTkp": "Kawasan Gedebage",
+        "jamKejadian": "15:30",
+        "faseWaktu": "Sore (15:00 - 18:30)",
+        "faseSingkat": "Sore (15.00–18.30)",
+        "timeGroup": "sore",
+        "waktuBerita": "Selasa, 27 Oktober 2026, pukul 15.30 (Bulan: April)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-134211922/pria-ini-curhat-di-medsos-ayahnya-nyaris-jadi-korban-penusukan-di-pasar-gedebage-bandung",
+        "clusterId": 7,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.584469,
+          -6.901764
+        ]
+      },
+      "properties": {
+        "eventId": "E56",
+        "judul": "Kasus Penusukan Remaja 17 Tahun di Kota Bandung Terungkap, Pelaku Kini Terancam Hukuman 15 Tahun Penjara",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Cicendo",
+        "detailTkp": "Jalan Komud Supadio, Kelurahan Husein Sastranegara, Kecamatan Cicendo (koordinat perkiraan)",
+        "jamKejadian": "22:00",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Selasa, 27 Oktober 2026 (Bulan: Oktober)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-137317849/kasus-penusukan-remaja-17-tahun-di-kota-bandung-terungkap-pelaku-kini-terancam-hukuman-15-tahun-penjara",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.58125,
+          -6.94322
+        ]
+      },
+      "properties": {
+        "eventId": "E57",
+        "judul": "Diduga Hendak Tawuran, Polisi Amankan Empat Remaja Beserta Tiga Senjata Tajamnya",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Babakan Ciparay",
+        "detailTkp": "Jalan Terusan Suryani",
+        "jamKejadian": "02:21",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "12 Jun 2026, sekitar pukul 02.21 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2487670/d",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.60143,
+          -6.9309
+        ]
+      },
+      "properties": {
+        "eventId": "E58",
+        "judul": "Seorang Warga Jadi Korban Pembacokan di Jalan Sudirman Kota Bandung",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Astanaanyar",
+        "detailTkp": "Jalan Sudirman",
+        "jamKejadian": "23:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Selasa, 27 Oktober 2026, sekitar pukul 23.30 WIB (Bulan: Agustus)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-13671213/seorang-warga-jadi-korban-pembacokan-di-jalan-sudirman-kota-bandung",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.66922,
+          -6.94928
+        ]
+      },
+      "properties": {
+        "eventId": "E59",
+        "judul": "Seorang Pria Dibacok OTK saat Menunggu Orang Tua di RS Al Islam Bandung",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Rancasari",
+        "detailTkp": "Jalan Soekarno-Hatta",
+        "jamKejadian": "02:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "02 Jun 2026, sekitar pukul 02.00 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2462244/s",
+        "clusterId": 6,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59944,
+          -6.92934
+        ]
+      },
+      "properties": {
+        "eventId": "E60",
+        "judul": "Tak Terima Ditegur saat Terobos Lampu Merah, Tiga Pemuda Keroyok Ojol di Bandung",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Astanaanyar",
+        "detailTkp": "Jalan Otista-Sudirman",
+        "jamKejadian": "-",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "02 Sep 2026 (Bulan: September)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/hukum/2701973/tak-terima-ditegur-saat-terobos-lampu-merah-tiga-pemuda-keroyok-ojol-di-bandung",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59818,
+          -6.90236
+        ]
+      },
+      "properties": {
+        "eventId": "E61",
+        "judul": "Motor Perempuan di Cicendo Digondol Pelaku dengan Modus Leasing Palsu",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Cicendo",
+        "detailTkp": "Jalan Pasirkaliki",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "30 Jul 2026 (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/hukum/2611801/motor-perempuan-di-cicendo-digondol-pelaku-dengan-modus-leasing-palsu",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.66046,
+          -6.91889
+        ]
+      },
+      "properties": {
+        "eventId": "E62",
+        "judul": "Korban Begal di Antapani Alami Luka Bacok, Polisi Buru Pelaku",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Antapani",
+        "detailTkp": "Jalan Tanjung Sari",
+        "jamKejadian": "-",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "08 Jun 2026 (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2476382/k",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57896,
+          -6.94743
+        ]
+      },
+      "properties": {
+        "eventId": "E63",
+        "judul": "Komitmen Cegah Gangguan Keamanan, Polisi Gagalkan Dugaan Tawuran di Bandung",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Babakan Ciparay",
+        "detailTkp": "Kawasan Babakan Ciparay",
+        "jamKejadian": "01:30",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "22 Jul 2026, sekitar pukul 01.30 WIB (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2589022/k",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.60836,
+          -6.94466
+        ]
+      },
+      "properties": {
+        "eventId": "E65",
+        "judul": "Pencurian Motor di Siang Bolong, Aksi Maling di Sukaati Bandung Terekam CCTV",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Regol",
+        "detailTkp": "Jalan Sukaati",
+        "jamKejadian": "12:00",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "Selasa, 27 Oktober 2026, pukul 12.00 WIB (Bulan: April)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-134315037/pencurian-motor-di-siang-bolong-aksi-maling-di-sukaati-bandung-terekam-cctv",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.66943,
+          -6.9516
+        ]
+      },
+      "properties": {
+        "eventId": "E66",
+        "judul": "Mencekam! Warga Temukan Korban Pembacokan Terkapar di Bahu Jalan Ciwastra Bandung Sabtu Malam",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Rancasari",
+        "detailTkp": "Kawasan Rancasari",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Selasa, 27 Oktober 2026 (Bulan: Agustus)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-139595787/mencekam-warga-temukan-korban-pembacokan-terkapar-di-bahu-jalan-ciwastra-bandung-sabtu-malam",
+        "clusterId": 6,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.63763,
+          -6.93478
+        ]
+      },
+      "properties": {
+        "eventId": "E67",
+        "judul": "Terekam CCTV! Motor KLX Dicuri di Kos-Kosan Maleer Bandung",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Batununggal",
+        "detailTkp": "Kawasan Batununggal",
+        "jamKejadian": "05:40",
+        "faseWaktu": "Pagi (05:00 - 11:00)",
+        "faseSingkat": "Pagi (05.00–11.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "Kamis 20 Agustus 2026, sekitar pukul 05.40 WIB (Bulan: Agustus)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2671444/t",
+        "clusterId": 4,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.70784,
+          -6.93124
+        ]
+      },
+      "properties": {
+        "eventId": "E68",
+        "judul": "Dipicu Dendam, Perempuan Ditikam Anak Tiri hingga Tewas di Panyileukan",
+        "kategori": "Pembunuhan",
+        "bobot": 5,
+        "kecamatan": "Panyileukan",
+        "detailTkp": "Jalan Pamitran",
+        "jamKejadian": "17:47",
+        "faseWaktu": "Sore (15:00 - 18:30)",
+        "faseSingkat": "Sore (15.00–18.30)",
+        "timeGroup": "sore",
+        "waktuBerita": "28 Sep 2026 (Bulan: September)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2766979/d",
+        "clusterId": 0,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.67232,
+          -6.95099
+        ]
+      },
+      "properties": {
+        "eventId": "E69",
+        "judul": "Polrestabes Bandung Bekuk 2 Begal yang Beraksi di Cipamokolan, Sudah 15 Kali Membegal",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Rancasari",
+        "detailTkp": "Kawasan Rancasari",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "Selasa, 27 Oktober 2026 (Bulan: Juni)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-132028351/polrestabes-bandung-bekuk-2-begal-yang-beraksi-di-cipamokolan-sudah-15-kali-membegal",
+        "clusterId": 6,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.58223,
+          -6.94662
+        ]
+      },
+      "properties": {
+        "eventId": "E70",
+        "judul": "Motor Pengemudi Ojol Diduga Dicuri di Jalan Pagarsih, Polisi Selidiki Rekaman CCTV",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Babakan Ciparay",
+        "detailTkp": "Jalan Pagarsih",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "20 Jul 2026 (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2582065/m",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.63071,
+          -6.89253
+        ]
+      },
+      "properties": {
+        "eventId": "E71",
+        "judul": "Dua Perampok Rumah Lansia di Cigadung Bandung Ditangkap Polisi",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Cibeunying Kaler",
+        "detailTkp": "Jalan Cigadung Raya Timur",
+        "jamKejadian": "11:30",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "04 Jun 2026, sekitar pukul 11.30 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2468488/d",
+        "clusterId": 3,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59461,
+          -6.90422
+        ]
+      },
+      "properties": {
+        "eventId": "E72",
+        "judul": "Cerita Korban Curas di Cicendo, Pelaku Pepet Kendaraan dan Rebut Ponsel",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Cicendo",
+        "detailTkp": "Jalan dr Otten",
+        "jamKejadian": "13:00",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "10 Jun 2026, sekitar pukul 13.00 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2481910/c",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59392,
+          -6.95099
+        ]
+      },
+      "properties": {
+        "eventId": "E73",
+        "judul": "Warga Inhoftank Amankan Dua Pria, Diduga Lakukan Kejahatan",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Bojongloa Kidul",
+        "detailTkp": "Jalan Infohtank",
+        "jamKejadian": "21:00",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "15 Jul 2026, sekitar pukul 21.00 WIB (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2569938/w",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61332,
+          -6.88494
+        ]
+      },
+      "properties": {
+        "eventId": "E74",
+        "judul": "Pelaku Penusukan Ojol di Bandung Terus Kesurupan, Polisi Belum Bisa Mintai Keterangan",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Coblong",
+        "detailTkp": "Kawasan Coblong",
+        "jamKejadian": "22:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Selasa, 27 Oktober 2026, pukul 22.30 WIB (Bulan: Agustus)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-138432130/pelaku-penusukan-ojol-di-bandung-terus-kesurupan-polisi-belum-bisa-mintai-keterangan",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.66124,
+          -6.91535
+        ]
+      },
+      "properties": {
+        "eventId": "E76",
+        "judul": "Gali Tanah dan Bawa Sajam di Antapani, Dua Pria Mencurigakan Ditangkap Polisi",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Antapani",
+        "detailTkp": "Jalan A.H. Nasution",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "21 Sep 2026 (Bulan: September)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2745951/g",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.58774,
+          -6.93543
+        ]
+      },
+      "properties": {
+        "eventId": "E77",
+        "judul": "Pria Lansia di Bandung jadi Korban Penusukan Debt Collector, Total Ada Empat Pelaku",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Bojongloa Kaler",
+        "detailTkp": "Kawasan Bojongloa Kaler",
+        "jamKejadian": "12:30",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "Selasa, 27 Oktober 2026, sekitar pukul 12.30 (Bulan: Oktober)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-135643054/pria-lansia-di-bandung-jadi-korban-penusukan-debt-collector-total-ada-empat-pelaku",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59515,
+          -6.94679
+        ]
+      },
+      "properties": {
+        "eventId": "E78",
+        "judul": "Dua Begal di Flyover Kopo Berhasil Diringkus Polisi",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Bojongloa Kidul",
+        "detailTkp": "Kawasan Bojongloa Kidul",
+        "jamKejadian": "03:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "14 Jul 2026, sekitar pukul 03.00 WIB (Bulan: Juli)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2568784/d",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.72437,
+          -6.92287
+        ]
+      },
+      "properties": {
+        "eventId": "E79",
+        "judul": "WargaCibiru Gagalkan Aksi Pencurian Motor Tukang Nasgor, Polisi Tangkap Pelaku",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Cibiru",
+        "detailTkp": "Jalan Cikuda",
+        "jamKejadian": "20:00",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "21 Jun 2026, sekitar pukul 20.00 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2508307/w",
+        "clusterId": 1,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61467,
+          -6.88717
+        ]
+      },
+      "properties": {
+        "eventId": "E80",
+        "judul": "Warga Gagalkan Aksi Curanmor di Sadangserang, Satu Pelaku Ditangkap",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Coblong",
+        "detailTkp": "Kawasan Coblong",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "24 Sep 2026 (Bulan: September)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2755620/w",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.63939,
+          -6.93329
+        ]
+      },
+      "properties": {
+        "eventId": "E81",
+        "judul": "Maling Masuk Gorong-gorong di Bandung, Korban Tabrak Motor Pelaku hingga Jatuh Bareng",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Batununggal",
+        "detailTkp": "Jalan Ibrahim Adjie",
+        "jamKejadian": "21:00",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Selasa, 27 Oktober 2026, pukul 21.00 WIB (Bulan: September)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-138615853/maling-masuk-gorong-gorong-di-bandung-korban-tabrak-motor-pelaku-hingga-jatuh-bareng",
+        "clusterId": 4,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57961,
+          -6.945
+        ]
+      },
+      "properties": {
+        "eventId": "E82",
+        "judul": "Polisi Amankan Satu Orang Terkait Penyerangan Juru Parkir di Pasar Caringin",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Babakan Ciparay",
+        "detailTkp": "Kawasan Babakan Ciparay",
+        "jamKejadian": "17:50",
+        "faseWaktu": "Sore (15:00 - 18:30)",
+        "faseSingkat": "Sore (15.00–18.30)",
+        "timeGroup": "sore",
+        "waktuBerita": "26 Okt 2026, sekitar pukul 17.50 WIB (Bulan: Oktober)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2842389/polisi-amankan-satu-orang-terkait-penyerangan-juru-parkir-di-pasar-caringin",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.65531,
+          -6.95916
+        ]
+      },
+      "properties": {
+        "eventId": "E83",
+        "judul": "Ada Lagi Aksi Kejahatan Jalanan di Bandung, Seorang Pengendara Motor Dikeroyok di Jalan Soekarno Hatta",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Buahbatu",
+        "detailTkp": "Jalan Soekarno Hatta",
+        "jamKejadian": "-",
+        "faseWaktu": "Pagi (05:00 - 11:00)",
+        "faseSingkat": "Pagi (05.00–11.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "Kamis, 22 Oktober 2026 (Bulan: Januari)",
+        "sumber": "PRFM News",
+        "url": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-136044421/ada-lagi-aksi-kejahatan-jalanan-di-bandung-seorang-pengendara-motor-dikeroyok-di-jalan-soekarno-hatta",
+        "clusterId": 5,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.63032,
+          -6.89638
+        ]
+      },
+      "properties": {
+        "eventId": "E84",
+        "judul": "Penghuni Asrama Gagalkan Percobaan Pencurian Motor di Sukaluyu Bandung",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Cibeunying Kaler",
+        "detailTkp": "Kawasan Cibeunying Kaler",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "08 Okt 2026 (Bulan: Oktober)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2796179/p",
+        "clusterId": 3,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.70945,
+          -6.93666
+        ]
+      },
+      "properties": {
+        "eventId": "E85",
+        "judul": "Polisi Sebut Kasus Viral di Cilengkrang Bukan Begal,Melainkan Pemerasan",
+        "kategori": "Pencurian (Curat) & Lainnya",
+        "bobot": 2,
+        "kecamatan": "Panyileukan",
+        "detailTkp": "Kawasan Panyileukan",
+        "jamKejadian": "19:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "22 Jun 2026, sekitar pukul 19.30 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2510732/p",
+        "clusterId": 0,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6888,
+          -6.95723
+        ]
+      },
+      "properties": {
+        "eventId": "E86",
+        "judul": "Polisi Tangkap Pria yang Lakukan Pencurian Dengan Modus Pura-Pura COD",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Gedebage",
+        "detailTkp": "Kawasan Gedebage",
+        "jamKejadian": "19:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "04 Jun 2026, sekitar pukul 19.30 WIB (Bulan: Juni)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2468417/p",
+        "clusterId": 7,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57745,
+          -6.91383
+        ]
+      },
+      "properties": {
+        "eventId": "E88",
+        "judul": "Nenek 88 Tahun Jadi Korban Jambret di Gang Fatah Bandung",
+        "kategori": "Penjambretan (Jambret)",
+        "bobot": 2,
+        "kecamatan": "Andir",
+        "detailTkp": "Kawasan Andir",
+        "jamKejadian": "20:15",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Senin 10 Agustus 2026, sekitar pukul 20.15 WIB (Bulan: Agustus)",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2647195/n",
+        "clusterId": 2,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5865,
+          -6.9335
+        ]
+      },
+      "properties": {
+        "eventId": "E89",
+        "judul": "Jambret Mengaku Petugas PDAM di Bandung Rampas Kalung Emas Wanita Lansia",
+        "kategori": "Penjambretan (Jambret)",
+        "bobot": 2,
+        "kecamatan": "Bojongloa Kaler",
+        "detailTkp": "Jalan Luna 3 (kejadian disebut Jumat 15 Okt 2026 di artikel; catatan: 15 Okt 2026 sebenarnya Kamis, hari/tanggal di sumber tidak cocok) Diliput juga RRI.co.id, 19 Okt 2026.",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "20 Okt 2026",
+        "sumber": "SATUJABAR",
+        "url": "https://satujabar.com/jambret-mengaku-petugas-pdam-di-bandung-rampas-kalung-emas-wanita-lansia/",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.67,
+          -6.951
+        ]
+      },
+      "properties": {
+        "eventId": "E90",
+        "judul": "Polisi Amankan Terduga Penjambret Anak di Bandung",
+        "kategori": "Penjambretan (Jambret)",
+        "bobot": 2,
+        "kecamatan": "Rancasari",
+        "detailTkp": "Kompleks Pasir Pogor, Kelurahan Mekarjaya (kejadian Jumat malam 16 Okt 2026; polisi tiba sekitar 20.10 WIB, jam kejadian pasti tidak disebut)",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "17 Okt 2026",
+        "sumber": "BSI News",
+        "url": "https://bsinews.id/polisi-amankan-penjambret-anak-bandung",
+        "clusterId": 6,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.571,
+          -6.927
+        ]
+      },
+      "properties": {
+        "eventId": "E91",
+        "judul": "Geng Motor Bacok Dua Pemuda di Bandung Kulon",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Bandung Kulon",
+        "detailTkp": "Jalan Bojong Raya, Gang H Sanusi (kejadian Senin 19 Okt 2026)",
+        "jamKejadian": "00:35",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "21 Okt 2026",
+        "sumber": "BSI News",
+        "url": "https://bsinews.id/geng-motor-bacok-pemuda-bandung-kulon",
+        "clusterId": 8,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.615,
+          -6.905
+        ]
+      },
+      "properties": {
+        "eventId": "E92",
+        "judul": "Keributan Kelompok Motor di Jalan Banda Bandung, Polisi Lakukan Penyelidikan",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Bandung Wetan",
+        "detailTkp": "Jalan Banda, Kelurahan Citarum (kejadian Sabtu 19 Sep 2026)",
+        "jamKejadian": "17:30",
+        "faseWaktu": "Sore (15:00 - 18:30)",
+        "faseSingkat": "Sore (15.00–18.30)",
+        "timeGroup": "sore",
+        "waktuBerita": "23 Sep 2026",
+        "sumber": "Satupiston",
+        "url": "https://www.satupiston.com/2026/09/keributan-kelompok-motor-di-jalan-banda.html",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.64525,
+          -6.90686
+        ]
+      },
+      "properties": {
+        "eventId": "E93",
+        "judul": "Polsek Cibeunying Kidul Dalami Dugaan Pengeroyokan di Apartemen Gateway Cicadas, Tujuh Saksi Dipanggil",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Cibeunying Kidul",
+        "detailTkp": "Apartemen Gateway Cicadas, Tower Emerald A lantai LG 1 Nomor 10, Jalan Ahmad Yani No. 669, Padasuka (koordinat perkiraan)",
+        "jamKejadian": "23:15",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "9 September 2026",
+        "sumber": "Media Polisi Nasional",
+        "url": "https://www.mediapolisinasional.net/polsek-cibeunying-kidul-dalami-dugaan-pengeroyokan-di-apartemen-gateway-cicadas-tujuh-saksi-dipanggil/",
+        "clusterId": -1,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.706604,
+          -6.932385
+        ]
+      },
+      "properties": {
+        "eventId": "E94",
+        "judul": "Viral Kasus Lansia Tewas Dianiaya Pemuda di Bandung, Dedi Mulyadi Sampaikan Duka hingga Beri Bantuan Rp50 Juta",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Panyileukan",
+        "detailTkp": "Halaman parkir Alfamart Bundaran Cibiru, Jalan A.H. Nasution (koordinat perkiraan)",
+        "jamKejadian": "01:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Rabu, 14 Januari 2026 | 15:09 WIB",
+        "sumber": "Grid.ID",
+        "url": "https://www.grid.id/amp/044341436/viral-kasus-lansia-tewas-dianiaya-pemuda-di-bandung-dedi-mulyadi-sampaikan-duka-hingga-beri-bantuan-rp50-juta?page=all",
+        "clusterId": 0,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.606,
+          -6.889
+        ]
+      },
+      "properties": {
+        "eventId": "E95",
+        "judul": "Tragis! Siswa SMAN 5 Bandung Tewas di Cihampelas, Diduga Jadi Korban Pengeroyokan Pelajar",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Coblong",
+        "detailTkp": "Jalan Cihampelas (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "14 Maret 2026",
+        "sumber": "JuaraNews",
+        "url": "https://juaranews.com/tragis-siswa-sman-5-bandung-tewas-di-cihampelas-diduga-jadi-korban-pengeroyokan-pelajar/",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.68122,
+          -6.92799
+        ]
+      },
+      "properties": {
+        "eventId": "E96",
+        "judul": "Mencekam! Mahasiswa Jadi Korban Dugaan Pembegalan di Cisaranten Bandung, Satu Orang Dibacok",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Arcamanik",
+        "detailTkp": "Pintu perlintasan rel kereta api Cisaranten Kulon; dugaan pembegalan terhadap 3 mahasiswa (FAA 20, WMS 19, SA 21) sepulang Festival Hadroh di Universitas Al-Ghifari, 1 korban dibacok (belati/sangkur) dan dibawa ke RS Al-Islam; laporan ke Polsek Arcamanik, konfirmasi polisi masih pending (koordinat perkiraan)",
+        "jamKejadian": "23:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "3 November 2026",
+        "sumber": "inet99.id",
+        "url": "https://www.inet99.id/2026/11/mencekam-mahasiswa-jadi-korban-dugaan.html",
+        "clusterId": 0,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.60452,
+          -6.94913
+        ]
+      },
+      "properties": {
+        "eventId": "E97",
+        "judul": "Diduga Siapkan Penyerangan, Tiga Pemuda Bersajam Diringkus Tim Prabu di Bandung",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Bojongloa Kidul",
+        "detailTkp": "Jalan Karasak Lama; Tim Prabu 1 Polrestabes Bandung mengamankan 3 pemuda yang diduga menyiapkan penyerangan terhadap warga; barang bukti 2 pedang, 1 celurit panjang, 1 batang besi panjang, 1 ponsel; diserahkan ke Polsek Bojongloa Kidul (koordinat perkiraan)",
+        "jamKejadian": "00:10",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "2 November 2026",
+        "sumber": "infobdg.com",
+        "url": "https://www.infobdg.com/v2/diduga-siapkan-penyerangan-tiga-pemuda-bersajam-diringkus-tim-prabu-di-bandung/",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61256,
+          -6.91349
+        ]
+      },
+      "properties": {
+        "eventId": "E98",
+        "judul": "Acungkan Samurai ke Polisi, Dua Pelajar Diduga Anggota Geng Motor Diciduk Tim Prabu",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Sumur Bandung",
+        "detailTkp": "Jalan Nias (pengejaran berakhir di sini; laporan awal keributan pemotor di sekitar Jalan Karapitan); Tim Prabu 3 mengamankan 2 pelajar SMA ZA (17) dan AAS (17) yang diduga anggota geng motor dan mengacungkan samurai ke petugas; 1 samurai disita (koordinat perkiraan)",
+        "jamKejadian": "04:38",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "28 September 2026",
+        "sumber": "kejakimpolnews.com",
+        "url": "https://kejakimpolnews.com/hukum-dan-kriminalitas-1/35992/acungkan-samurai-ke-polisi-dua-pelajar-diduga-anggota-geng-motor-diciduk-tim-prabu.html",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.56714,
+          -6.92721
+        ]
+      },
+      "properties": {
+        "eventId": "E99",
+        "judul": "Begal Beraksi dengan Senjata Pedang Samurai di Cijerah, Tas berisi Uang dan HP diambil dan Korban Terluka",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Bandung Kulon",
+        "detailTkp": "Jembatan Cinta Cijerah; korban pemotor dipepet dan dipaksa menyerahkan tas berisi dompet dan HP, korban dibacok (luka punggung hingga pinggang); artikel menyebut rentang waktu 22.30-02.00 WIB dan kejadian sekitar 02.00 WIB; laporan bersumber dari postingan Instagram, belum ada keterangan resmi polisi (koordinat perkiraan)",
+        "jamKejadian": "02:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "16 Agustus 2026",
+        "sumber": "kejakimpolnews.com",
+        "url": "https://kejakimpolnews.com/hukum-dan-kriminalitas-1/35343/begal-beraksi-dengan-senjata-pedang-samurai-di-cijerah-tas-berisi-uang-dan-hp-diambil-dan-korban-terluka.html",
+        "clusterId": 8,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.70088,
+          -6.92002
+        ]
+      },
+      "properties": {
+        "eventId": "E100",
+        "judul": "Kompak, Pasutri Warga Cibiru Pelaku Begal Motor di Sejumlah Tempat ini Diamankan Polsek Panyileukan",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Panyileukan",
+        "detailTkp": "Jalan Sindangsari RT 06 RW 04, Kelurahan Cipadung Kulon; pasutri AS (31) dan PS (26) merampas HP Infinix Hot 11 Play dari pelajar 17 tahun yang dibonceng (modus jambret paksa, dijerat Pasal 479 KUHP tentang curas); kerugian sekitar Rp1.300.000; LP/B/33/VII/2026 Polsek Panyileukan (koordinat perkiraan) Juga diliput RRI.co.id, 5 Agu 2026 (dengan label Ujungberung).",
+        "jamKejadian": "19:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "7 Agustus 2026",
+        "sumber": "kejakimpolnews.com",
+        "url": "https://kejakimpolnews.com/hukum-dan-kriminalitas-1/35211/kompak-pasutri-warga-cibiru-pelaku-begal-motor-di-sejumlah-tempat-ini-diamankan-polsek-panyileukan.html",
+        "clusterId": 0,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.62182,
+          -6.91706
+        ]
+      },
+      "properties": {
+        "eventId": "E101",
+        "judul": "Mau Tawuran, 13 Pria 11 di Antaranya Pelajar Disergap Polisi di Jln. Gudang Selatan, 16 Motor dan 2 Sajam Diamankan",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Sumur Bandung",
+        "detailTkp": "Jalan Gudang Selatan; patroli KRYD/Tim Prabu Polrestabes Bandung menyergap 13 pria (11 pelajar) yang diduga hendak tawuran; 16 motor disita; jumlah sajam berbeda antara judul (2) dan isi artikel (3 bilah); diserahkan ke Satreskrim Polrestabes Bandung (koordinat perkiraan)",
+        "jamKejadian": "00:30",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "13 September 2026",
+        "sumber": "kejakimpolnews.com",
+        "url": "https://kejakimpolnews.com/hukum-dan-kriminalitas-1/35750/mau-tawuran-13-pria-11-di-antaranya-pelajar-disergap-polisi-di-jln-gudang-selatan-16-motor-dan-2-sajam-diamankan.html",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.650042,
+          -6.924996
+        ]
+      },
+      "properties": {
+        "eventId": "E102",
+        "judul": "Hendak Tawuran, 20 Remaja Berbekal Senjata Tajam Diamankan Polrestabes di By Pass-Kiaracondong Bandung",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Kiaracondong",
+        "detailTkp": "Jalan Ibrahim Adjie, simpang By Pass-Kiaracondong; 20 remaja (19 pelajar SMA dan 1 dewasa) yang diduga hendak tawuran diamankan Polrestabes Bandung dan Polsek Buahbatu; 5 sajam (3 celurit, 2 golok) dan 7 motor disita; kelompok dibawa ke Polsek Buahbatu (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "22 Agustus 2026",
+        "sumber": "kejakimpolnews.com",
+        "url": "https://kejakimpolnews.com/hukum-dan-kriminalitas-1/35440/hendak-tawuran-20-remaja-berbekal-senjata-tajam-diamankan-polrestabes-di-by-pass-kiaracondong-bandung.html",
+        "clusterId": 4,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.625156,
+          -6.934163
+        ]
+      },
+      "properties": {
+        "eventId": "E103",
+        "judul": "Penjual Telur Gulung Dibui Usai Bobol Kantor Buruh di Bandung",
+        "kategori": "Pencurian (Curat) & Lainnya",
+        "bobot": 2,
+        "kecamatan": "Lengkong",
+        "detailTkp": "Kantor buruh, Jalan Lodaya (kejadian 10 Mei 2026 sekitar pukul 01.00; koordinat perkiraan)",
+        "jamKejadian": "01:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "30 Okt 2026",
+        "sumber": "detikJabar",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8730709/penjual-telur-gulung-dibui-usai-bobol-kantor-buruh-di-bandung",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.661,
+          -6.917
+        ]
+      },
+      "properties": {
+        "eventId": "E104",
+        "judul": "Detik-detik Motor Matik Digondol Maling dari Penginapan di Antapani",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Antapani",
+        "detailTkp": "Penginapan di Antapani (kejadian 22 Sep 2026; koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "23 Sep 2026",
+        "sumber": "detikJabar",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8676439/detik-detik-motor-matik-digondol-maling-dari-penginapan-di-antapani",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.601838,
+          -6.933467
+        ]
+      },
+      "properties": {
+        "eventId": "E105",
+        "judul": "Buron Berdarah Pasirkoja yang Kini Meringkuk di Penjara",
+        "kategori": "Pembunuhan",
+        "bobot": 5,
+        "kecamatan": "Astanaanyar",
+        "detailTkp": "Pasirkoja (kejadian 29 Jan 2026, pengeroyokan berujung kematian; koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "8 Jul 2026",
+        "sumber": "detikJabar",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8564163/buronan-berdarah-pasirkoja-yang-kini-meringkuk-di-penjara",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.723,
+          -6.923
+        ]
+      },
+      "properties": {
+        "eventId": "E106",
+        "judul": "4 Fakta Pria di Cibiru Dikeroyok gegara Sering Malak Pengamen-Pedagang",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Cibiru",
+        "detailTkp": "Bundaran Cibiru, Jalan AH Nasution, Kelurahan Cipadung (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Sore (15:00 - 18:30)",
+        "faseSingkat": "Sore (15.00–18.30)",
+        "timeGroup": "sore",
+        "waktuBerita": "25 Sep 2026",
+        "sumber": "detikJabar",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8677681/4-fakta-pria-di-cibiru-dikeroyok-gegara-sering-malak-pengamen-pedagang",
+        "clusterId": 1,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.654,
+          -6.957
+        ]
+      },
+      "properties": {
+        "eventId": "E107",
+        "judul": "Kronologi Jambret Siang Bolong di Buahbatu Bandung, Pelaku AS Pasrah Dikepung Warga",
+        "kategori": "Penjambretan (Jambret)",
+        "bobot": 2,
+        "kecamatan": "Buahbatu",
+        "detailTkp": "Jalur lambat Jalan Soekarno-Hatta, Kelurahan Jatisari (kejadian 30 Mei 2026; koordinat perkiraan)",
+        "jamKejadian": "12:30",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "1 Jun 2026",
+        "sumber": "Tribun Jabar",
+        "url": "https://jabar.tribunnews.com/metro-bandung/1174495/kronologi-jambret-siang-bolong-di-buahbatu-bandung-pelaku-as-pasrah-dikepung-warga",
+        "clusterId": 5,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.618,
+          -6.904
+        ]
+      },
+      "properties": {
+        "eventId": "E108",
+        "judul": "Viral Video Penjambretan HP Penumpang, Driver Ojol di Bandung Malah Dituduh Komplotan",
+        "kategori": "Penjambretan (Jambret)",
+        "bobot": 2,
+        "kecamatan": "Bandung Wetan",
+        "detailTkp": "Kawasan Jalan Supratman-Ahmad Yani (kejadian 4 Mar 2026; ruas jalan koridor, kecamatan mengikuti laporan; koordinat perkiraan)",
+        "jamKejadian": "03:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "6 Mar 2026",
+        "sumber": "Tribun Jabar",
+        "url": "https://jabar.tribunnews.com/metro-bandung/1166238/viral-video-penjambretan-hp-penumpang-driver-ojol-di-bandung-malah-dituduh-komplotan",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.594,
+          -6.949
+        ]
+      },
+      "properties": {
+        "eventId": "E109",
+        "judul": "Mekarwangi Mencekam! 17 Pemuda Bawa Parang Diciduk Tim Prabu, SOTR di Bandung Resmi Dilarang",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Bojongloa Kidul",
+        "detailTkp": "Mekarwangi (kejadian 24 Feb 2026 dini hari, preventif: 17 pemuda bersajam diamankan patroli; koordinat perkiraan)",
+        "jamKejadian": "04:17",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "24 Feb 2026",
+        "sumber": "ANTARA Jabar",
+        "url": "https://jabar.antaranews.com/berita/679370/mekarwangi-mencekam-17-pemuda-bawa-parang-diciduk-tim-prabu-sotr-di-bandung-resmi-dilarang",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.612,
+          -6.915
+        ]
+      },
+      "properties": {
+        "eventId": "E110",
+        "judul": "Kabel dan Modul Lampu Merah Tamblong Bandung Dicuri, 3 Mobil Langsung Tabrakan",
+        "kategori": "Pencurian (Curat) & Lainnya",
+        "bobot": 2,
+        "kecamatan": "Sumur Bandung",
+        "detailTkp": "Simpang Jalan Tamblong-Naripan (kejadian 27 Sep 2026 malam; koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "28 Sep 2026",
+        "sumber": "Tribun Jabar",
+        "url": "https://jabar.tribunnews.com/metro-bandung/1185551/kabel-dan-modul-lampu-merah-tamblong-bandung-dicuri-3-mobil-langsung-tabrakan",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.601569,
+          -6.933974
+        ]
+      },
+      "properties": {
+        "eventId": "E111",
+        "judul": "Dua Terduga Pencurian Gagal Bawa Kabur Motor di Astanaanyar Bandung, Berakhir Mendekam di Tahanan",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Astanaanyar",
+        "detailTkp": "Gang Karasak Tengah II (kejadian 3 Jul 2026 dini hari; koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "3 Jul 2026",
+        "sumber": "Tribun Jabar",
+        "url": "https://jabar.tribunnews.com/metro-bandung/1177543/dua-terduga-pencurian-gagal-bawa-kabur-motor-di-astanaanyar-bandung-berakhir-mendekam-di-tahanan",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.625117,
+          -6.933941
+        ]
+      },
+      "properties": {
+        "eventId": "E112",
+        "judul": "Kejam! Pria di Bandung Sekap dan Aniaya Teman Wanitanya",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Lengkong",
+        "detailTkp": "Kamar apartemen, wilayah Polsek Lengkong (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "13 Okt 2026",
+        "sumber": "detikJabar",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8705404/kejam-pria-di-bandung-sekap-dan-aniaya-teman-wanitanya",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.708,
+          -6.932
+        ]
+      },
+      "properties": {
+        "eventId": "E113",
+        "judul": "Viral 7 Motor Penonton Konser di Bandung Raib",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Panyileukan",
+        "detailTkp": "Area parkir konser, Tritan Point (kejadian sekitar 30-31 Mei 2026; koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "1 Jun 2026",
+        "sumber": "detikJabar",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8513399/viral-7-motor-penonton-konser-di-bandung-raib",
+        "clusterId": 0,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.58,
+          -6.947
+        ]
+      },
+      "properties": {
+        "eventId": "E114",
+        "judul": "Fakta-fakta Kasus Begal Teriak Begal di Babakan Ciparay Bandung",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Babakan Ciparay",
+        "detailTkp": "Jalan Babakan Ciparay dekat KOPTI (koordinat perkiraan)",
+        "jamKejadian": "23:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "8 Mei 2026",
+        "sumber": "detikJabar",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8479145/fakta-fakta-kasus-begal-teriak-begal-di-babakan-ciparay-bandung",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.630099,
+          -6.888075
+        ]
+      },
+      "properties": {
+        "eventId": "E115",
+        "judul": "Polrestabes Bandung Ungkap Kasus Pembunuhan Akibat Cekcok, Satu Pelaku Diamankan",
+        "kategori": "Pembunuhan",
+        "bobot": 5,
+        "kecamatan": "Cibeunying Kaler",
+        "detailTkp": "Jalan Surapati Sentot Alibasyah, Kelurahan Cihaurgeulis (kejadian Selasa 7 Jul 2026; koordinat perkiraan)",
+        "jamKejadian": "20:50",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "10 Jul 2026",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/polrestabes-bandung-ungkap-kasus-pembunuhan-akibat-cekcok-satu-pelaku-diamankan/",
+        "clusterId": 3,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.712,
+          -6.958
+        ]
+      },
+      "properties": {
+        "eventId": "E116",
+        "judul": "Modus Periksa Surat Kendaraan, Polisi Gadungan Kakak-Adik Bunuh Pemancing di Bandung",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Gedebage",
+        "detailTkp": "Area pemancingan Jalan SOR GBLA dekat Kilometer 148 Tol Gedebage (konferensi pers 6 Mar 2026, penyelidikan sekitar seminggu; tanggal dan jam kejadian pasti tidak disebut di artikel; korban meninggal, kategori mengikuti modus curas sesuai dakwaan, bukan Pembunuhan; koordinat perkiraan) Korban ACN, pelajar warga Cibeunying Kaler; pamit memancing Sabtu malam 21/2/2026, ditemukan Minggu 22/2/2026 di selokan/saluran air; HP dan alat pancing ikut hilang. [dari E125 — Tribratanews]",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "6 Mar 2026",
+        "sumber": "Posnews",
+        "url": "https://www.posnews.co.id/modus-periksa-surat-kendaraan-polisi-gadungan-kakak-adik-bunuh-pemancing-di-bandung/",
+        "clusterId": -1,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61287,
+          -6.94002
+        ]
+      },
+      "properties": {
+        "eventId": "E117",
+        "judul": "Oknum Mengaku Ketua Maluku Utara Bersatu Diduga Aniaya Mahasiswa di Regol Bandung, Korban Lapor ke Polsek Regol",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Regol",
+        "detailTkp": "Jl. Sripohaci No.19, Kecamatan Regol (kejadian Rabu 28 Okt 2026; dugaan penganiayaan, belum ada konfirmasi resmi polisi atas klaim jabatan pelaku; koordinat perkiraan)",
+        "jamKejadian": "19:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "31 Okt 2026",
+        "sumber": "indonesia-indonesia.id",
+        "url": "https://www.indonesia-indonesia.id/2026/10/oknum-mengaku-ketua-maluku-utara-bersatu-diduga-aniaya-mahasiswa-di-regol-bandung-korban-lapor-ke-polsek-regol.html",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61,
+          -6.88
+        ]
+      },
+      "properties": {
+        "eventId": "E118",
+        "judul": "Polisi Bongkar Motif Pencurian Kabel Traffic Light di Bandung, Ternyata Demi Ini",
+        "kategori": "Pencurian (Curat) & Lainnya",
+        "bobot": 2,
+        "kecamatan": "Coblong",
+        "detailTkp": "Jalan Cipaganti (pelaku G ditangkap saat beraksi mencuri kabel traffic light; konferensi pers 2 Okt 2026, tanggal kejadian pasti tidak disebut di artikel; berbeda TKP dengan E110 simpang Tamblong-Naripan; koordinat perkiraan)",
+        "jamKejadian": "20:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "4 Okt 2026",
+        "sumber": "Hasanah",
+        "url": "https://hasanah.id/berita/354083/polisi-bongkar-motif-pencurian-kabel-traffic-light-di-bandung-ternyata-demi-ini",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.7046,
+          -6.9085
+        ]
+      },
+      "properties": {
+        "eventId": "E119",
+        "judul": "Polisi Selidki Kematian Pria dengan Luka Tusuk di Ujungberung",
+        "kategori": "Pembunuhan",
+        "bobot": 5,
+        "kecamatan": "Ujungberung",
+        "detailTkp": "Alun-alun Ujungberung (koordinat perkiraan)",
+        "jamKejadian": "03:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "25 Mei 2026 00:00 WIB",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2440665/polisi-selidki-kematian-pria-dengan-luka-tusuk-di-ujungberung",
+        "clusterId": 0,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5959,
+          -6.9042
+        ]
+      },
+      "properties": {
+        "eventId": "E120",
+        "judul": "Dua Begal Nekat Beraksi Siang Bolong di Cicendo Bandung Diamankan Polisi",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Cicendo",
+        "detailTkp": "Cicendo (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "09 Jun 2026 00:00 WIB",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2480313/dua-begal-nekat-beraksi-siang-bolong-di-cicendo-bandung-diamankan-polisi",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5798,
+          -6.9451
+        ]
+      },
+      "properties": {
+        "eventId": "E121",
+        "judul": "Bawa Senjata Tajam dan Ancam Warga di Cibolerang, Seorang Pria Diamankan Polisi",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Babakan Ciparay",
+        "detailTkp": "Babakan Ciparay (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "24 Jul 2026 00:00 WIB",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2594496/bawa-senjata-tajam-dan-ancam-warga-di-cibolerang-seorang-pria-diamankan-polisi",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.595682,
+          -6.904245
+        ]
+      },
+      "properties": {
+        "eventId": "E122",
+        "judul": "Begal Bersenjata Beraksi di Cicendo Bandung",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Cicendo",
+        "detailTkp": "Jalan Gunung Batu; korban ditembak di kepala saat mempertahankan barang (koordinat perkiraan)",
+        "jamKejadian": "03:55",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "24 Apr 2026 00:00 WIB",
+        "sumber": "Kompas.com",
+        "url": "https://bandung.kompas.com/read/2026/04/24/160744978/begal-bersenjata-beraksi-di-cicendo-bandung-korban-luka-tembak-di-kepala",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6307,
+          -6.8961
+        ]
+      },
+      "properties": {
+        "eventId": "E126",
+        "judul": "Gerak Cepat Polrestabes Bandung Bekuk Dua Pelaku Begal Sadis yang Bacok Kontraktor di Jalan Supratman",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Cibeunying Kaler",
+        "detailTkp": "Satuan Reserse Kriminal (Satreskrim) Polrestabes Bandung berhasil menangkap dua pelaku pencurian dengan kekerasan yang beraksi secara sadis di kawasan Jalan Supratman, Kelurahan Cihaurgeulis, Kecamatan Cibeunying Kaler, Kota Bandung. Kedua pelaku, yang berinisial JS (25) dan BS (22), kini telah diamankan setelah sempat melarikan diri usai melukai k (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "30 Jan 2026 00:00 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/gerak-cepat-polrestabes-bandung-bekuk-dua-pelaku-begal-sadis-yang-bacok-kontraktor-di-jalan-supratman/",
+        "clusterId": 3,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.691187,
+          -6.927654
+        ]
+      },
+      "properties": {
+        "eventId": "E127",
+        "judul": "Detik-Detik Curanmor di Gedebage Bandung: Pelaku Tembak Korban 5 Kali",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Cinambo",
+        "detailTkp": "Jalan Gedebage Selatan, Kelurahan Babakan Penghulu (koordinat perkiraan) Pelaku S ditangkap, rekannya L kabur (diduga ke Cianjur Selatan); korban R, petugas keamanan gudang, mengalami 5 luka tembak dari senpi rakitan (soft gun modifikasi). [dari E123 — Tribratanews]",
+        "jamKejadian": "18:30",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "17 Apr 2026 00:00 WIB",
+        "sumber": "Kompas.com",
+        "url": "https://bandung.kompas.com/read/2026/04/17/185541178/detik-detik-curanmor-di-gedebage-bandung-pelaku-tembak-korban-5-kali",
+        "clusterId": 0,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5877,
+          -6.934
+        ]
+      },
+      "properties": {
+        "eventId": "E129",
+        "judul": "Polrestabes Bandung Gerak Cepat Amankan Pelaku Penganiayaan di Bojongloa Kaler Dua Pelaku Lain Diburu",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Bojongloa Kaler",
+        "detailTkp": "Kawasan Bojongloa Kaler; korban diserang saat berhenti di atas motor Vespa (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "10 Jan 2026 00:00 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/polrestabes-bandung-gerak-cepat-amankan-pelaku-penganiayaan-di-bojongloa-kaler-dua-pelaku-lain-diburu/",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.615228,
+          -6.914907
+        ]
+      },
+      "properties": {
+        "eventId": "E130",
+        "judul": "Polrestabes Bandung Ringkus Pelaku Penganiayaan Lansia hingga Tewas di Jalan Riau",
+        "kategori": "Pembunuhan",
+        "bobot": 5,
+        "kecamatan": "Sumur Bandung",
+        "detailTkp": "Jalan L.L.R.E. Martadinata (Riau), Kelurahan Merdeka, Kecamatan Sumur Bandung (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "Wed, 10 Jun 2026 11:30 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/polrestabes-bandung-ringkus-pelaku-penganiayaan-lansia-hingga-tewas-di-jalan-riau",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6175,
+          -6.9201
+        ]
+      },
+      "properties": {
+        "eventId": "E131",
+        "judul": "Teror Begal Bersamurai di Bandung Lukai Warga, Dua Pelaku Dibekuk",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Kota Bandung (Umum)",
+        "detailTkp": "Kota Bandung (koordinat perkiraan)",
+        "jamKejadian": "03:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Tue, 14 Jul 2026 20:22 WIB",
+        "sumber": "Kompas.id",
+        "url": "https://www.kompas.id/artikel/teror-begal-dengan-samurai-di-bandung-lukai-warga-dua-pelaku-dibekuk",
+        "clusterId": 2,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5691,
+          -6.9271
+        ]
+      },
+      "properties": {
+        "eventId": "E132",
+        "judul": "Sekelompok Geng Motor di Bandung Diduga Bentrok dengan Warga",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Bandung Kulon",
+        "detailTkp": "Jalan Raya Cigondewah Kaler (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "19 Jul 2026, 10:19 WIB",
+        "sumber": "IDN Times Jabar",
+        "url": "https://jabar.idntimes.com/news/jawa-barat/sekelompok-geng-motor-di-bandung-diduga-bentrok-dengan-warga-00-9y7yl-fwng1h",
+        "clusterId": 8,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.673752,
+          -6.954563
+        ]
+      },
+      "properties": {
+        "eventId": "E134",
+        "judul": "Polisi Selidik Pencurian Kotak Amal Masjid di Cipamokolan Bandung yang Viral",
+        "kategori": "Pencurian (Curat) & Lainnya",
+        "bobot": 2,
+        "kecamatan": "Rancasari",
+        "detailTkp": "Kelurahan Cipamokolan, Kecamatan Rancasari (koordinat perkiraan)",
+        "jamKejadian": "02:56",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "2026-07-16 22:23 WIB",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2574924/polisi-selidik-pencurian-kotak-amal-masjid-di-cipamokolan-bandung-yang-viral",
+        "clusterId": 6,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.654,
+          -6.9575
+        ]
+      },
+      "properties": {
+        "eventId": "E135",
+        "judul": "Polisi Amankan Pria yang Diduga Aniaya Tukang Tambal Ban di Buahbatu Bandung",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Buahbatu",
+        "detailTkp": "Buahbatu (koordinat perkiraan)",
+        "jamKejadian": "13:20",
+        "faseWaktu": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "2026-08-28 13:15 WIB",
+        "sumber": "RRI.co.id",
+        "url": "https://rri.co.id/bandung/hukum/kriminalitas/2687143/polisi-amankan-pria-yang-diduga-aniaya-tukang-tambal-ban-di-buahbatu-bandung",
+        "clusterId": 5,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.704705,
+          -6.908238
+        ]
+      },
+      "properties": {
+        "eventId": "E137",
+        "judul": "Nekat Curi HP dari Holder Motor, Dua Pemuda Ditangkap Polisi Ujungberung",
+        "kategori": "Pencurian (Curat) & Lainnya",
+        "bobot": 2,
+        "kecamatan": "Ujungberung",
+        "detailTkp": "Minimarket di kawasan Cigending, Kecamatan Ujungberung (koordinat perkiraan)",
+        "jamKejadian": "23:00",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "Selasa, 30 Jun 2026 09:21 WIB",
+        "sumber": "detikJabar",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8553219/nekat-curi-hp-dari-holder-motor-dua-pemuda-ditangkap-polisi-ujungberung",
+        "clusterId": 0,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59196,
+          -6.8871
+        ]
+      },
+      "properties": {
+        "eventId": "E138",
+        "judul": "Viral Begal Rebut HP Mahasiswi di Jalan Cibogo Sukajadi Bandung Polsek Sukajadi Buru Dua Pelaku",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Sukajadi",
+        "detailTkp": "Jalan Cibogo — kejadian Jumat, 20 November 2026 malam; dua pelaku berboncengan motor merebut HP mahasiswi yang berjalan sendirian (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "24 Nov 2026 13:31 WIB",
+        "sumber": "Jabarklik",
+        "url": "https://jabarklik.com/detail/47141/viral-begal-rebut-hp-mahasiswi-di-jalan-cibogo-sukajadi-bandung-polsek-sukajadi-buru-dua-pelaku",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.612496,
+          -6.939929
+        ]
+      },
+      "properties": {
+        "eventId": "E139",
+        "judul": "Polrestabes Bandung Ungkap Enam Laporan Curanmor Delapan Tersangka Diamankan",
+        "kategori": "Curanmor",
+        "bobot": 3,
+        "kecamatan": "Regol",
+        "detailTkp": "Area parkir Jalan Karapitan — kejadian 4 November 2026 sekitar pukul 01.00 WIB; Yamaha Mio biru dicuri, pelaku pakai mobil Honda Brio putih (koordinat perkiraan)",
+        "jamKejadian": "01:00",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "12 Nov 2026 16:42 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/polrestabes-bandung-ungkap-enam-laporan-curanmor-delapan-tersangka-diamankan/",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.61306,
+          -6.88494
+        ]
+      },
+      "properties": {
+        "eventId": "E140",
+        "judul": "Polisi Amankan Tujuh Remaja di Bandung Aksi Tawuran",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Coblong",
+        "detailTkp": "Jalan Tamansari sekitar Kebun Binatang — PREVENTIF: 7 remaja diduga hendak tawuran diamankan saat patroli dini hari Minggu, 15 November 2026; klewang, celurit, dan bat stick disita (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "16 Nov 2026 13:33 WIB",
+        "sumber": "Sekitar Bandung",
+        "url": "https://www.sekitarbandung.com/polisi-amankan-tujuh-remaja-di-bandung/",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.596214,
+          -6.903823
+        ]
+      },
+      "properties": {
+        "eventId": "E141",
+        "judul": "Gagalkan Aksi Geng Motor di Cicendo Polrestabes Bandung Amankan Tiga Pemuda Berbekal Golok Modifikasi",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Cicendo",
+        "detailTkp": "Gunung Batu — PREVENTIF: 3 remaja geng motor Lapendos diduga hendak tawuran ke Cimahi, diamankan warga dan Tim Prabu Kamis, 5 November 2026 malam; golok modifikasi disita (koordinat perkiraan)",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "6 Nov 2026 14:46 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/gagalkan-aksi-geng-motor-di-cicendo-polrestabes-bandung-amankan-tiga-pemuda-berbekal-golok-modifikasi/",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.595656,
+          -6.903977
+        ]
+      },
+      "properties": {
+        "eventId": "E142",
+        "judul": "Remaja 17 Tahun Tewas Dikeroyok di Bandung Pelaku Sempat Ajak Minum Minuman Keras",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Cicendo",
+        "detailTkp": "Jalan Komud Supadio Gang RW 09 (depan bengkel tambal ban) — korban Reza Dian Pratama (17) dikeroyok Senin, 23 November 2026 sekitar pukul 23.00 WIB dan Selasa, 24 November 2026 sekitar pukul 01.30 WIB, meninggal Selasa sore di RS Rajawali; kategori mengikuti modus pengeroyokan bukan outcome, penyebab kematian masih menunggu ekshumasi/autopsi (koordinat perkiraan)",
+        "jamKejadian": "23:00",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "29 Nov 2026 17:50 WIB",
+        "sumber": "Pojok.co.id",
+        "url": "https://pojok.co.id/berita/remaja-17-tahun-tewas-dikeroyok-di-bandung-pelaku-sempat-ajak-minum-minuman-keras",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.590239,
+          -6.896231
+        ]
+      },
+      "properties": {
+        "eventId": "E143",
+        "judul": "Respons Cepat Laporan 110 Satreskrim Polrestabes Bandung Ringkus Pelaku Penarikan Paksa Kendaraan di Pasteur",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Cicendo",
+        "detailTkp": "Jalan dr. Djunjunan (Pasteur); intimidasi & penarikan paksa kendaraan",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "4 Maret 2026 19:22 WIB",
+        "sumber": "DIVISI HUMAS POLRI",
+        "url": "",
+        "clusterId": 2,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5769,
+          -6.912567
+        ]
+      },
+      "properties": {
+        "eventId": "E144",
+        "judul": "Andir Police Arrest Impostor Using AI-Generated Police Photos to Steal Resident in Bandung",
+        "kategori": "Pencurian (Curat) & Lainnya",
+        "bobot": 2,
+        "kecamatan": "Andir",
+        "detailTkp": "Jalan Jenderal Sudirman; penipuan modus polisi gadungan (foto AI)",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "15 Agustus 2026 06:30 WIB",
+        "sumber": "INP / Indonesian National Police",
+        "url": "",
+        "clusterId": 2,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.607485,
+          -6.903846
+        ]
+      },
+      "properties": {
+        "eventId": "E145",
+        "judul": "Black-Clad Group Vandalizes Public Facilities on May Day West Java Police Chief",
+        "kategori": "Tawuran & Geng Motor",
+        "bobot": 3,
+        "kecamatan": "Bandung Wetan",
+        "detailTkp": "Kawasan Tamansari; perusakan fasilitas umum & pos polisi saat May Day",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "02 Mei 2026 03:30 WIB",
+        "sumber": "INP / Indonesian National Police",
+        "url": "https://inp.polri.go.id/artikel/black-clad-group-vandalizes-public-facilities-on-may-day-west-java-police-chief",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.649948,
+          -6.92504
+        ]
+      },
+      "properties": {
+        "eventId": "E146",
+        "judul": "Drug Smuggling Busted Police Uncovers Method of Consuming Marijuana through Tea",
+        "kategori": "Narkoba & Obat Ilegal",
+        "bobot": 2,
+        "kecamatan": "Kiaracondong",
+        "detailTkp": "Kawasan Kiaracondong; pengungkapan 12 kg ganja modus teh",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "30 Oktober 2026 00:00 WIB",
+        "sumber": "INP / Indonesian National Police",
+        "url": "",
+        "clusterId": 4,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.614762,
+          -6.939996
+        ]
+      },
+      "properties": {
+        "eventId": "E147",
+        "judul": "Polrestabes Bandung Bongkar Budidaya 27 Batang Ganja di Atap Rumah Kawasan Regol",
+        "kategori": "Narkoba & Obat Ilegal",
+        "bobot": 2,
+        "kecamatan": "Regol",
+        "detailTkp": "Jalan Sriwulan, Ancol; budidaya 27 batang ganja di atap rumah",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "9 Oktober 2026 00:00 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.576535,
+          -6.912594
+        ]
+      },
+      "properties": {
+        "eventId": "E148",
+        "judul": "Polrestabes Bandung Gerebek Kawasan Andir 21 Orang Positif Sabu Diringkus",
+        "kategori": "Narkoba & Obat Ilegal",
+        "bobot": 2,
+        "kecamatan": "Andir",
+        "detailTkp": "Kawasan Andir; penggerebekan narkoba 21 orang positif sabu",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "9 Oktober 2026 00:00 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "",
+        "clusterId": 2,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6119,
+          -6.9008
+        ]
+      },
+      "properties": {
+        "eventId": "E149",
+        "judul": "Polrestabes Bandung Usut Penyerangan Truk Dalmas di Sulanjana Tiga Petugas Luka Luka",
+        "kategori": "Penganiayaan Berat / Sajam",
+        "bobot": 4,
+        "kecamatan": "Bandung Wetan",
+        "detailTkp": "Jalan Sulanjana - Cikapayang; penyerangan truk Dalmas (3 petugas luka)",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "20 Oktober 2026 00:00 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/polrestabes-bandung-usut-penyerangan-truk-dalmas-di-sulanjana-tiga-petugas-luka-luka/",
+        "clusterId": 2,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6628,
+          -6.9178
+        ]
+      },
+      "properties": {
+        "eventId": "E150",
+        "judul": "Diduga Hendak Transaksi Narkoba di Antapani Polrestabes Bandung Amankan Dua Pria",
+        "kategori": "Narkoba & Obat Ilegal",
+        "bobot": 2,
+        "kecamatan": "Antapani",
+        "detailTkp": "Kawasan Antapani; penangkapan 2 pria transaksi narkoba",
+        "jamKejadian": "-",
+        "faseWaktu": "Tidak Disebutkan",
+        "faseSingkat": "Beragam waktu",
+        "timeGroup": "tidak_disebutkan",
+        "waktuBerita": "21 September 2026 00:00 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/diduga-hendak-transaksi-narkoba-di-antapani-polrestabes-bandung-amankan-dua-pria/",
+        "clusterId": 4,
+        "tingkat": "sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5944,
+          -6.9465
+        ]
+      },
+      "properties": {
+        "eventId": "E151",
+        "judul": "Polrestabes Bandung Ringkus 3 Polisi Gadungan Modus Razia Narkoba di Leuwipanjang",
+        "kategori": "Begal & Curas",
+        "bobot": 4,
+        "kecamatan": "Bojongloa Kidul",
+        "detailTkp": "Terminal Leuwipanjang; 3 polisi gadungan modus razia narkoba merampas HP & motor",
+        "jamKejadian": "-",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "9 Juni 2026 16:47 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/polrestabes-bandung-ringkus-3-polisi-gadungan-modus-razia-narkoba-di-leuwipanjang/",
+        "clusterId": 4,
+        "tingkat": "tinggi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.58462,
+          -6.911871
+        ]
+      },
+      "properties": {
+        "eventId": "E152",
+        "judul": "Polrestabes Bandung Gulung Jaringan Obat Terlarang di Ciroyom Sita Tramadol hingga Hexymer Siap Edar",
+        "kategori": "Narkoba & Obat Ilegal",
+        "bobot": 2,
+        "kecamatan": "Andir",
+        "detailTkp": "Jalan Ciroyom; pengungkapan peredaran obat keras Tramadol & Hexymer",
+        "jamKejadian": "20:00",
+        "faseWaktu": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "timeGroup": "malam_dinihari",
+        "waktuBerita": "22 Mei 2026 14:17 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/polrestabes-bandung-gulung-jaringan-obat-terlarang-di-ciroyom-sita-tramadol-hingga-hexymer-siap-edar/",
+        "clusterId": 2,
+        "tingkat": "rendah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.69802,
+          -6.956741
+        ]
+      },
+      "properties": {
+        "eventId": "E153",
+        "judul": "Polrestabes Bandung Selidiki Penemuan Jasad Bayi Laki-Laki di Aliran Sungai Cinambo",
+        "kategori": "Pembunuhan",
+        "bobot": 5,
+        "kecamatan": "Gedebage",
+        "detailTkp": "Aliran Sungai Cinambo, Cisaranten Kidul; penemuan jasad bayi laki-laki",
+        "jamKejadian": "10:00",
+        "faseWaktu": "Pagi (05:00 - 11:00)",
+        "faseSingkat": "Pagi (05.00–11.00)",
+        "timeGroup": "pagi_siang",
+        "waktuBerita": "28 Mei 2026 20:05 WIB",
+        "sumber": "Tribratanews Polda Jabar",
+        "url": "https://tribratanews.jabar.polri.go.id/polrestabes-bandung-selidiki-penemuan-jasad-bayi-laki-laki-di-aliran-sungai-cinambo/",
+        "clusterId": 7,
+        "tingkat": "tinggi"
+      }
+    }
+  ]
+}

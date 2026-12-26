@@ -1,0 +1,462 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.59392,
+              -6.95099
+            ],
+            [
+              107.57896,
+              -6.94743
+            ],
+            [
+              107.5779,
+              -6.94335
+            ],
+            [
+              107.58776,
+              -6.93167
+            ],
+            [
+              107.66124,
+              -6.91535
+            ],
+            [
+              107.6628,
+              -6.9178
+            ],
+            [
+              107.65019,
+              -6.93267
+            ],
+            [
+              107.60452,
+              -6.94913
+            ],
+            [
+              107.59392,
+              -6.95099
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "clusterId": 4,
+        "namaArea": "Babakan Ciparay",
+        "kecamatanDominan": "Babakan Ciparay",
+        "jumlahInsiden": 44,
+        "skorKeparahan": 149,
+        "kategoriDominan": "Begal & Curas",
+        "faseDominan": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "tingkat": "tinggi",
+        "centroid": [
+          107.60886,
+          -6.93677
+        ],
+        "saranWarga": [
+          "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+          "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan."
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.59149,
+              -6.88727
+            ],
+            [
+              107.61,
+              -6.88
+            ],
+            [
+              107.615406,
+              -6.884785
+            ],
+            [
+              107.62182,
+              -6.91706
+            ],
+            [
+              107.6175,
+              -6.9201
+            ],
+            [
+              107.57745,
+              -6.91383
+            ],
+            [
+              107.576535,
+              -6.912594
+            ],
+            [
+              107.59149,
+              -6.88727
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "clusterId": 2,
+        "namaArea": "Coblong – Cicendo",
+        "kecamatanDominan": "Coblong",
+        "jumlahInsiden": 37,
+        "skorKeparahan": 117,
+        "kategoriDominan": "Begal & Curas",
+        "faseDominan": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "tingkat": "tinggi",
+        "centroid": [
+          107.60333,
+          -6.90019
+        ],
+        "saranWarga": [
+          "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+          "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan."
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.704705,
+              -6.908238
+            ],
+            [
+              107.70945,
+              -6.93666
+            ],
+            [
+              107.68122,
+              -6.92799
+            ],
+            [
+              107.68467,
+              -6.92186
+            ],
+            [
+              107.704705,
+              -6.908238
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "clusterId": 0,
+        "namaArea": "Panyileukan – Ujungberung",
+        "kecamatanDominan": "Panyileukan",
+        "jumlahInsiden": 15,
+        "skorKeparahan": 52,
+        "kategoriDominan": "Curanmor",
+        "faseDominan": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "tingkat": "tinggi",
+        "centroid": [
+          107.69842,
+          -6.92305
+        ],
+        "saranWarga": [
+          "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+          "Gunakan kunci ganda dan parkir kendaraan di area terang yang terpantau."
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.6323,
+              -6.89608
+            ],
+            [
+              107.63032,
+              -6.89638
+            ],
+            [
+              107.62964,
+              -6.89367
+            ],
+            [
+              107.630099,
+              -6.888075
+            ],
+            [
+              107.6323,
+              -6.89608
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "clusterId": 3,
+        "namaArea": "Cibeunying Kaler",
+        "kecamatanDominan": "Cibeunying Kaler",
+        "jumlahInsiden": 6,
+        "skorKeparahan": 23,
+        "kategoriDominan": "Begal & Curas",
+        "faseDominan": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "tingkat": "sedang",
+        "centroid": [
+          107.63063,
+          -6.89381
+        ],
+        "saranWarga": [
+          "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+          "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan."
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.673752,
+              -6.954563
+            ],
+            [
+              107.6688,
+              -6.95195
+            ],
+            [
+              107.66922,
+              -6.94928
+            ],
+            [
+              107.67232,
+              -6.95099
+            ],
+            [
+              107.673752,
+              -6.954563
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "clusterId": 6,
+        "namaArea": "Rancasari",
+        "kecamatanDominan": "Rancasari",
+        "jumlahInsiden": 6,
+        "skorKeparahan": 19,
+        "kategoriDominan": "Penganiayaan Berat / Sajam",
+        "faseDominan": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "tingkat": "sedang",
+        "centroid": [
+          107.67059,
+          -6.95156
+        ],
+        "saranWarga": [
+          "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+          "Segera putar balik atau menjauh bila melihat kerumunan mencurigakan di jalan."
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.68916,
+              -6.95993
+            ],
+            [
+              107.6888,
+              -6.95723
+            ],
+            [
+              107.69802,
+              -6.956741
+            ],
+            [
+              107.69323,
+              -6.95884
+            ],
+            [
+              107.68916,
+              -6.95993
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "clusterId": 7,
+        "namaArea": "Gedebage",
+        "kecamatanDominan": "Gedebage",
+        "jumlahInsiden": 4,
+        "skorKeparahan": 17,
+        "kategoriDominan": "Penganiayaan Berat / Sajam",
+        "faseDominan": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "tingkat": "rendah",
+        "centroid": [
+          107.6923,
+          -6.95819
+        ],
+        "saranWarga": [
+          "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+          "Segera putar balik atau menjauh bila melihat kerumunan mencurigakan di jalan."
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.65404,
+              -6.95452
+            ],
+            [
+              107.65531,
+              -6.95916
+            ],
+            [
+              107.65356,
+              -6.95801
+            ],
+            [
+              107.65404,
+              -6.95452
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "clusterId": 5,
+        "namaArea": "Buahbatu",
+        "kecamatanDominan": "Buahbatu",
+        "jumlahInsiden": 5,
+        "skorKeparahan": 16,
+        "kategoriDominan": "Begal & Curas",
+        "faseDominan": "Siang (11:00 - 15:00)",
+        "faseSingkat": "Siang (11.00–15.00)",
+        "tingkat": "rendah",
+        "centroid": [
+          107.65418,
+          -6.95724
+        ],
+        "saranWarga": [
+          "Tetap perhatikan kondisi sekitar dan pilih koridor jalan utama yang ramai.",
+          "Simpan ponsel dan barang berharga di dalam tas saat berkendara atau berjalan."
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.72437,
+              -6.92287
+            ],
+            [
+              107.723,
+              -6.923
+            ],
+            [
+              107.72319,
+              -6.92297
+            ],
+            [
+              107.72437,
+              -6.92287
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "clusterId": 1,
+        "namaArea": "Cibiru",
+        "kecamatanDominan": "Cibiru",
+        "jumlahInsiden": 3,
+        "skorKeparahan": 10,
+        "kategoriDominan": "Curanmor",
+        "faseDominan": "Malam (18:30 - 24:00)",
+        "faseSingkat": "Malam (18.30–24.00)",
+        "tingkat": "rendah",
+        "centroid": [
+          107.72352,
+          -6.92295
+        ],
+        "saranWarga": [
+          "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+          "Gunakan kunci ganda dan parkir kendaraan di area terang yang terpantau."
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.571,
+              -6.927
+            ],
+            [
+              107.56714,
+              -6.92721
+            ],
+            [
+              107.5691,
+              -6.9271
+            ],
+            [
+              107.571,
+              -6.927
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "clusterId": 8,
+        "namaArea": "Bandung Kulon",
+        "kecamatanDominan": "Bandung Kulon",
+        "jumlahInsiden": 3,
+        "skorKeparahan": 10,
+        "kategoriDominan": "Tawuran & Geng Motor",
+        "faseDominan": "Dini Hari (00:00 - 05:00)",
+        "faseSingkat": "Dini Hari (00.00–05.00)",
+        "tingkat": "rendah",
+        "centroid": [
+          107.56908,
+          -6.9271
+        ],
+        "saranWarga": [
+          "Hindari melintas sendiri di jalan sepi pada pukul 22.00 – 05.00 WIB.",
+          "Segera putar balik atau menjauh bila melihat kerumunan mencurigakan di jalan."
+        ]
+      }
+    }
+  ]
+}

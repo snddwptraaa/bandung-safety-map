@@ -1,0 +1,217 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ground-page: #f7f6f2;
+  --ground-surface: #ffffff;
+  --ground-subtle: #efece6;
+  --ground-map: #eceae2;
+  --ink-primary: #171614;
+  --ink-secondary: #47443f;
+  --ink-muted: #6b6760;
+  --accent-civic: #1d4ed8;
+  --accent-civic-text: #1d4ed8;
+  --status-high: #c83226;
+  --status-medium: #b45309;
+  --status-low: #15803d;
+  --surface-high-soft: #fef2f2;
+  --surface-medium-soft: #fef3c7;
+  --surface-low-soft: #f0fdf4;
+  --surface-civic-soft: #eff6ff;
+  --text-high-strong: #991b1b;
+  --text-medium-strong: #92400e;
+  --text-low-strong: #166534;
+  --border-subtle: rgba(23, 22, 20, 0.14);
+
+  /* shadcn/ui semantic variable bridge */
+  --background: var(--ground-page);
+  --foreground: var(--ink-primary);
+  --card: var(--ground-surface);
+  --card-foreground: var(--ink-primary);
+  --popover: var(--ground-surface);
+  --popover-foreground: var(--ink-primary);
+  --primary: var(--accent-civic);
+  --primary-foreground: #ffffff;
+  --secondary: var(--ground-subtle);
+  --secondary-foreground: var(--ink-primary);
+  --muted: var(--ground-subtle);
+  --muted-foreground: var(--ink-muted);
+  --accent: var(--ground-subtle);
+  --accent-foreground: var(--ink-primary);
+  --destructive: var(--status-high);
+  --destructive-foreground: #ffffff;
+  --border: var(--border-subtle);
+  --input: var(--border-subtle);
+  --ring: var(--accent-civic);
+  --radius: 0.5rem;
+}
+
+.dark {
+  color-scheme: dark;
+  --ground-page: #0c0c0e;
+  --ground-surface: #141417;
+  --ground-subtle: #1f1f24;
+  --ground-map: #111115;
+  --ink-primary: #f4f4f5;
+  --ink-secondary: #c4c4cc;
+  --ink-muted: #8e8e98;
+  --accent-civic: #2563eb;
+  --accent-civic-text: #60a5fa;
+  --status-high: #ef4444;
+  --status-medium: #f59e0b;
+  --status-low: #22c55e;
+  --surface-high-soft: #2b1515;
+  --surface-medium-soft: #2c2111;
+  --surface-low-soft: #13281c;
+  --surface-civic-soft: #14223d;
+  --text-high-strong: #fca5a5;
+  --text-medium-strong: #fcd34d;
+  --text-low-strong: #86efac;
+  --border-subtle: rgba(244, 244, 245, 0.14);
+
+  /* shadcn/ui semantic variable bridge */
+  --background: var(--ground-page);
+  --foreground: var(--ink-primary);
+  --card: var(--ground-surface);
+  --card-foreground: var(--ink-primary);
+  --popover: var(--ground-surface);
+  --popover-foreground: var(--ink-primary);
+  --primary: var(--accent-civic);
+  --primary-foreground: #ffffff;
+  --secondary: var(--ground-subtle);
+  --secondary-foreground: var(--ink-primary);
+  --muted: var(--ground-subtle);
+  --muted-foreground: var(--ink-muted);
+  --accent: var(--ground-subtle);
+  --accent-foreground: var(--ink-primary);
+  --destructive: var(--status-high);
+  --destructive-foreground: #ffffff;
+  --border: var(--border-subtle);
+  --input: var(--border-subtle);
+  --ring: var(--accent-civic);
+}
+
+@theme inline {
+  --color-page: var(--ground-page);
+  --color-surface: var(--ground-surface);
+  --color-subtle: var(--ground-subtle);
+  --color-map: var(--ground-map);
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-civic: var(--accent-civic);
+  --color-civic-text: var(--accent-civic-text);
+  --color-civic-soft: var(--surface-civic-soft);
+  --color-high: var(--status-high);
+  --color-high-soft: var(--surface-high-soft);
+  --color-high-strong: var(--text-high-strong);
+  --color-medium: var(--status-medium);
+  --color-medium-soft: var(--surface-medium-soft);
+  --color-medium-strong: var(--text-medium-strong);
+  --color-low: var(--status-low);
+  --color-low-soft: var(--surface-low-soft);
+  --color-low-strong: var(--text-low-strong);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "IBM Plex Mono", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--ground-page);
+  color: var(--ink-primary);
+  font-family: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-civic);
+  outline-offset: 2px;
+}
+
+.mapboxgl-popup-content {
+  background-color: var(--ground-surface) !important;
+  border-radius: 10px !important;
+  padding: 14px 16px !important;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14) !important;
+  font-family: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif !important;
+  color: var(--ink-primary);
+}
+
+.mapboxgl-popup-anchor-top .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-top-left .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-top-right .mapboxgl-popup-tip {
+  border-bottom-color: var(--ground-surface) !important;
+}
+
+.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-bottom-left .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-bottom-right .mapboxgl-popup-tip {
+  border-top-color: var(--ground-surface) !important;
+}
+
+.mapboxgl-popup-anchor-left .mapboxgl-popup-tip {
+  border-right-color: var(--ground-surface) !important;
+}
+
+.mapboxgl-popup-anchor-right .mapboxgl-popup-tip {
+  border-left-color: var(--ground-surface) !important;
+}
+
+.mapboxgl-popup-close-button {
+  font-size: 18px !important;
+  padding: 4px 8px !important;
+  color: var(--ink-muted) !important;
+}
+
+.mapboxgl-ctrl-group {
+  background: var(--ground-surface) !important;
+  border: 1px solid var(--border-subtle) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12) !important;
+}
+
+.mapboxgl-ctrl-group button + button {
+  border-top: 1px solid var(--border-subtle) !important;
+}
+
+.dark .mapboxgl-ctrl-group button .mapboxgl-ctrl-icon {
+  filter: invert(0.92);
+}
+
+.dark .mapboxgl-ctrl-attrib {
+  background-color: rgba(20, 20, 23, 0.8) !important;
+  color: #c4c4cc !important;
+}
+
+.dark .mapboxgl-ctrl-attrib a {
+  color: #60a5fa !important;
+}
