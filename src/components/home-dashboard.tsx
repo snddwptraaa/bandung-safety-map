@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import {
   AlertCircle,
   ArrowRight,
+  ChevronDown,
   LocateFixed,
   Search,
   X,
@@ -87,6 +88,7 @@ export function HomeDashboard({
   } | null>(null);
   const [gpsStatus, setGpsStatus] = useState<string | null>(null);
   const [gpsLoading, setGpsLoading] = useState(false);
+  const [districtCardOpen, setDistrictCardOpen] = useState(false);
 
   const filteredIncidents = useMemo(
     () => filterIncidents(incidents.features, timeFilter, query),
@@ -299,31 +301,72 @@ export function HomeDashboard({
             <Card
               role="complementary"
               aria-label={`Informasi kewaspadaan Kecamatan ${selectedDistrict.kecamatan}`}
-              className="border-ink/15 p-5 shadow-sm lg:absolute lg:top-4 lg:right-4 lg:z-10 lg:w-[318px] lg:bg-surface/97 lg:backdrop-blur-sm"
+              className="overflow-hidden border-ink/15 p-0 shadow-sm lg:absolute lg:top-4 lg:right-4 lg:z-10 lg:w-[318px] lg:bg-surface/97 lg:backdrop-blur-sm"
             >
-              <Badge variant={tierBadgeVariant(selectedDistrict.tingkat)}>
-                {activeTierStyle.symbol} {selectedDistrict.labelTingkat}
-              </Badge>
-              <h2 className="mt-2.5 text-[20px] font-bold tracking-tight text-ink">
-                {selectedDistrict.kecamatan}
-              </h2>
-              <p className="mt-1.5 text-[14px] leading-relaxed text-ink-secondary">
-                {selectedDistrict.ringkasanWarga}
-              </p>
+              <button
+                type="button"
+                onClick={() => setDistrictCardOpen((prev) => !prev)}
+                aria-expanded={districtCardOpen}
+                aria-controls="detail-wilayah-terpilih"
+                className="min-h-[44px] w-full p-4 text-left transition-colors hover:bg-subtle/50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-civic"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <Badge variant={tierBadgeVariant(selectedDistrict.tingkat)}>
+                    {activeTierStyle.symbol} {selectedDistrict.labelTingkat}
+                  </Badge>
+                  <span className="inline-flex items-center gap-1 text-[13px] font-semibold text-civic-text">
+                    {districtCardOpen ? "Ringkas" : "Lihat detail"}
+                    <ChevronDown
+                      className={cn(
+                        "h-4 w-4 transition-transform duration-200",
+                        districtCardOpen && "rotate-180"
+                      )}
+                      aria-hidden="true"
+                    />
+                  </span>
+                </div>
+                <h2 className="mt-2 text-[19px] leading-snug font-bold tracking-tight text-ink">
+                  {selectedDistrict.kecamatan}
+                </h2>
+                <p className="mt-0.5 text-[13px] text-ink-muted">
+                  {selectedDistrict.totalInsiden} kejadian · Rawan{" "}
+                  {selectedDistrict.jamRawanSingkat}
+                </p>
+              </button>
 
-              <Separator className="my-3.5" />
+              <div
+                id="detail-wilayah-terpilih"
+                aria-hidden={!districtCardOpen}
+                className={cn(
+                  "grid transition-[grid-template-rows,opacity] duration-200 ease-out",
+                  districtCardOpen
+                    ? "grid-rows-[1fr] opacity-100"
+                    : "grid-rows-[0fr] opacity-0"
+                )}
+              >
+                <div className="overflow-hidden">
+                  <div className="px-4 pb-4">
+                    <Separator className="mb-3.5" />
+                    <p className="text-[14px] leading-relaxed text-ink-secondary">
+                      {selectedDistrict.ringkasanWarga}
+                    </p>
 
-              <p className="text-[13px] font-semibold text-ink">
-                Saran untuk warga:
-              </p>
-              <ul className="mt-1.5 space-y-1.5 text-[13px] leading-relaxed text-ink-secondary">
-                {selectedDistrict.saranWarga.slice(0, 2).map((tip) => (
-                  <li key={tip} className="flex gap-2">
-                    <span className="font-bold text-ink-muted">•</span>
-                    <span>{tip}</span>
-                  </li>
-                ))}
-              </ul>
+                    <Separator className="my-3.5" />
+
+                    <p className="text-[13px] font-semibold text-ink">
+                      Saran untuk warga:
+                    </p>
+                    <ul className="mt-1.5 space-y-1.5 text-[13px] leading-relaxed text-ink-secondary">
+                      {selectedDistrict.saranWarga.slice(0, 2).map((tip) => (
+                        <li key={tip} className="flex gap-2">
+                          <span className="font-bold text-ink-muted">•</span>
+                          <span>{tip}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
             </Card>
           )}
         </div>
